@@ -89,6 +89,8 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 | 119 | 27/11/2026 | Threads (auto, 13h00) | O elogio que mais pesa é o que chega depois que a gente já desistiu de esperar. | reconhecimento/tempo | contemplativa | a gente | "O X que mais pesa é o que chega depois que a gente já Y" | reconhecimento tardio pesa mais que o esperado |
 | 120 | 28/11/2026 | X (manual, 12h) | Quem aprende cedo a não incomodar cresce achando que pedir é luxo dos outros. | infância/autoestima | contemplativa | impessoal | "Quem aprende cedo a X cresce achando que Y é luxo dos outros" | a criança que não incomodava vira adulto que não ousa pedir |
 | 121 | 28/11/2026 | Threads (auto, 13h00) | Muita saudade é só vontade de voltar a ser quem a gente era perto de certas pessoas. | identidade/relações | contemplativa | a gente | "Muita X é só vontade de voltar a ser Y" | a saudade de alguém como saudade de quem éramos perto dela |
+| 122 | 29/11/2026 | X (manual, 12h) | Quem se acostuma a ser útil esquece que também podia ser apenas bem-vindo. | identidade/pertencimento | contemplativa | impessoal | "Quem se acostuma a X esquece que também podia ser Y" | utilidade como substituto de pertencimento |
+| 123 | 29/11/2026 | Threads (auto, 13h00) | Todo hábito pequeno repetido sem plateia vira, um dia, a pessoa que a gente é. | hábito/identidade | contemplativa | a gente | "Todo X pequeno repetido sem Y vira, um dia, Z" | hábito discreto e repetido forma a identidade |
 
 ## Banco de reserva (candidatas aprovadas não usadas)
 - "Há pedidos de desculpa que não pedem perdão. Só pedem que o assunto acabe." (relações; evitar até ~22/10, perto da 036 sobre desculpas)
