@@ -1,6 +1,6 @@
 # Registro de frases (Threads & X) de @surtodelucidez
 
-Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 122.
+Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 126.
 Cada linha: número | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight central
 
 | nº | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight |
@@ -91,6 +91,8 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 | 121 | 28/11/2026 | Threads (auto, 13h00) | Muita saudade é só vontade de voltar a ser quem a gente era perto de certas pessoas. | identidade/relações | contemplativa | a gente | "Muita X é só vontade de voltar a ser Y" | a saudade de alguém como saudade de quem éramos perto dela |
 | 122 | 29/11/2026 | X (manual, 12h) | Quem se acostuma a ser útil esquece que também podia ser apenas bem-vindo. | identidade/pertencimento | contemplativa | impessoal | "Quem se acostuma a X esquece que também podia ser Y" | utilidade como substituto de pertencimento |
 | 123 | 29/11/2026 | Threads (auto, 13h00) | Todo hábito pequeno repetido sem plateia vira, um dia, a pessoa que a gente é. | hábito/identidade | contemplativa | a gente | "Todo X pequeno repetido sem Y vira, um dia, Z" | hábito discreto e repetido forma a identidade |
+| 124 | 30/11/2026 | X (manual, 12h) | Trabalhar demais vira prova de valor quando a gente não aprendeu a medir o próprio valor de outro jeito. | trabalho/autoestima | contemplativa | a gente | "X demais vira prova de Y quando a gente não aprendeu a Z" | excesso de trabalho como medida de valor próprio |
+| 125 | 30/11/2026 | Threads (auto, 13h00) | Às vezes perdoar quem errou com a gente é mais fácil do que perdoar quem a gente foi por aguentar calado. | culpa/autoperdão | desconfortável | a gente | "Às vezes X é mais fácil do que Y" | perdoar o outro é mais fácil que perdoar a si por ter calado |
 
 ## Banco de reserva (candidatas aprovadas não usadas)
 - "Há pedidos de desculpa que não pedem perdão. Só pedem que o assunto acabe." (relações; evitar até ~22/10, perto da 036 sobre desculpas)
