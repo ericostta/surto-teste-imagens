@@ -1,6 +1,6 @@
 # Registro de frases (Threads & X) de @surtodelucidez
 
-Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 126.
+Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 128.
 Cada linha: número | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight central
 
 | nº | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight |
@@ -93,6 +93,8 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 | 123 | 29/11/2026 | Threads (auto, 13h00) | Todo hábito pequeno repetido sem plateia vira, um dia, a pessoa que a gente é. | hábito/identidade | contemplativa | a gente | "Todo X pequeno repetido sem Y vira, um dia, Z" | hábito discreto e repetido forma a identidade |
 | 124 | 30/11/2026 | X (manual, 12h) | Trabalhar demais vira prova de valor quando a gente não aprendeu a medir o próprio valor de outro jeito. | trabalho/autoestima | contemplativa | a gente | "X demais vira prova de Y quando a gente não aprendeu a Z" | excesso de trabalho como medida de valor próprio |
 | 125 | 30/11/2026 | Threads (auto, 13h00) | Às vezes perdoar quem errou com a gente é mais fácil do que perdoar quem a gente foi por aguentar calado. | culpa/autoperdão | desconfortável | a gente | "Às vezes X é mais fácil do que Y" | perdoar o outro é mais fácil que perdoar a si por ter calado |
+| 126 | 01/12/2026 | X (manual, 12h) | A gente cobra coerência dos outros porque é mais barato do que aceitar que as pessoas mudam. | relações/mudança | observacional | a gente | "A gente cobra X dos outros porque é mais barato do que Y" | coerência cobrada como atalho para não aceitar a mudança alheia |
+| 127 | 01/12/2026 | Threads (auto, 13h00) | Certas amizades acabam sem briga, só porque ninguém quis ser o primeiro a procurar. | amizade/orgulho | contemplativa | impessoal | "Certas X acabam sem Y, só porque ninguém quis ser o primeiro a Z" | amizades que terminam por orgulho mútuo, sem conflito |
 
 ## Banco de reserva (candidatas aprovadas não usadas)
 - "Há pedidos de desculpa que não pedem perdão. Só pedem que o assunto acabe." (relações; evitar até ~22/10, perto da 036 sobre desculpas)
