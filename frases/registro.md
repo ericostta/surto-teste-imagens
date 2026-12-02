@@ -1,6 +1,6 @@
 # Registro de frases (Threads & X) de @surtodelucidez
 
-Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 128.
+Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 130.
 Cada linha: número | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight central
 
 | nº | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight |
@@ -95,6 +95,8 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 | 125 | 30/11/2026 | Threads (auto, 13h00) | Às vezes perdoar quem errou com a gente é mais fácil do que perdoar quem a gente foi por aguentar calado. | culpa/autoperdão | desconfortável | a gente | "Às vezes X é mais fácil do que Y" | perdoar o outro é mais fácil que perdoar a si por ter calado |
 | 126 | 01/12/2026 | X (manual, 12h) | A gente cobra coerência dos outros porque é mais barato do que aceitar que as pessoas mudam. | relações/mudança | observacional | a gente | "A gente cobra X dos outros porque é mais barato do que Y" | coerência cobrada como atalho para não aceitar a mudança alheia |
 | 127 | 01/12/2026 | Threads (auto, 13h00) | Certas amizades acabam sem briga, só porque ninguém quis ser o primeiro a procurar. | amizade/orgulho | contemplativa | impessoal | "Certas X acabam sem Y, só porque ninguém quis ser o primeiro a Z" | amizades que terminam por orgulho mútuo, sem conflito |
+| 128 | 02/12/2026 | X (manual, 12h) | Quem sempre foi o engraçado do grupo aprende cedo que ficar triste dá mais trabalho, porque ninguém sabe o que fazer com isso. | identidade/papel social | observacional | impessoal | "Quem sempre foi X aprende cedo que Y dá mais trabalho, porque Z" | o papel social de engraçado torna a tristeza difícil de mostrar |
+| 129 | 02/12/2026 | Threads (auto, 13h00) | A gente guarda mensagens antigas menos por saudade da pessoa e mais por saudade de quem a gente era quando as escrevia. | memória/identidade | afetiva | a gente | "A gente guarda X menos por Y e mais por Z" | saudade das mensagens antigas é saudade de si mesmo |
 
 ## Banco de reserva (candidatas aprovadas não usadas)
 - "Há pedidos de desculpa que não pedem perdão. Só pedem que o assunto acabe." (relações; evitar até ~22/10, perto da 036 sobre desculpas)
