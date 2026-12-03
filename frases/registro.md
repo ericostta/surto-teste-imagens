@@ -1,6 +1,6 @@
 # Registro de frases (Threads & X) de @surtodelucidez
 
-Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 130.
+Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 132.
 Cada linha: número | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight central
 
 | nº | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight |
@@ -97,6 +97,8 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 | 127 | 01/12/2026 | Threads (auto, 13h00) | Certas amizades acabam sem briga, só porque ninguém quis ser o primeiro a procurar. | amizade/orgulho | contemplativa | impessoal | "Certas X acabam sem Y, só porque ninguém quis ser o primeiro a Z" | amizades que terminam por orgulho mútuo, sem conflito |
 | 128 | 02/12/2026 | X (manual, 12h) | Quem sempre foi o engraçado do grupo aprende cedo que ficar triste dá mais trabalho, porque ninguém sabe o que fazer com isso. | identidade/papel social | observacional | impessoal | "Quem sempre foi X aprende cedo que Y dá mais trabalho, porque Z" | o papel social de engraçado torna a tristeza difícil de mostrar |
 | 129 | 02/12/2026 | Threads (auto, 13h00) | A gente guarda mensagens antigas menos por saudade da pessoa e mais por saudade de quem a gente era quando as escrevia. | memória/identidade | afetiva | a gente | "A gente guarda X menos por Y e mais por Z" | saudade das mensagens antigas é saudade de si mesmo |
+| 130 | 03/12/2026 | X (manual, 12h) | Há objetos que a gente não usa nem ama, só não consegue jogar fora porque eles guardam uma versão nossa que ainda não se despediu. | objetos/memória | contemplativa | a gente | "Há X que a gente não Y nem Z, só não consegue W porque..." | guardar objetos é adiar a despedida de quem a gente foi |
+| 131 | 03/12/2026 | Threads (auto, 13h00) | Solidão boa é aquela em que o silêncio deixa de ser castigo e vira descanso. | solidão/autoconhecimento | contemplativa | impessoal | "X boa é aquela em que Y deixa de ser Z e vira W" | silêncio como descanso, não castigo |
 
 ## Banco de reserva (candidatas aprovadas não usadas)
 - "Há pedidos de desculpa que não pedem perdão. Só pedem que o assunto acabe." (relações; evitar até ~22/10, perto da 036 sobre desculpas)
