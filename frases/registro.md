@@ -1,6 +1,6 @@
 # Registro de frases (Threads & X) de @surtodelucidez
 
-Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 132.
+Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 136.
 Cada linha: número | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight central
 
 | nº | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight |
@@ -101,6 +101,8 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 | 131 | 03/12/2026 | Threads (auto, 13h00) | Solidão boa é aquela em que o silêncio deixa de ser castigo e vira descanso. | solidão/autoconhecimento | contemplativa | impessoal | "X boa é aquela em que Y deixa de ser Z e vira W" | silêncio como descanso, não castigo |
 | 132 | 04/12/2026 | X (manual, 12h) | Todo mundo tem uma música que só ouve sozinho, como quem visita um cômodo fechado da própria casa. | música/intimidade | contemplativa | impessoal | "Todo X tem uma Y que só Z sozinho, como quem W" | a música privada como cômodo fechado da casa interior |
 | 133 | 04/12/2026 | Threads (auto, 13h00) | Quem pede desculpa sempre pelo mesmo erro já não está pedindo perdão, está pedindo mais prazo. | relações/desculpas | incisiva | impessoal | "Quem X sempre pelo mesmo erro já não está Y, está Z" | pedir desculpa repetida como pedido de prazo, não de perdão |
+| 134 | 05/12/2026 | X (manual, 12h) | Pedir ajuda cedo custa um pouco de orgulho; pedir tarde custa muito mais, e quase sempre com juros. | vida adulta/orgulho | observacional | impessoal | "Pedir X cedo custa Y; pedir tarde custa muito mais" | adiar o pedido de ajuda encarece o problema |
+| 135 | 05/12/2026 | Threads (auto, 13h00) | A casa da infância encolhe com o tempo, e a gente só percebe que cresceu quando precisa abaixar para entrar. | infância/tempo | contemplativa | a gente | "A X da infância encolhe com o tempo, e a gente só percebe que Y quando Z" | o encolhimento da casa antiga como medida do quanto crescemos |
 
 ## Banco de reserva (candidatas aprovadas não usadas)
 - "Há pedidos de desculpa que não pedem perdão. Só pedem que o assunto acabe." (relações; evitar até ~22/10, perto da 036 sobre desculpas)
