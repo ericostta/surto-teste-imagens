@@ -105,6 +105,8 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 | 135 | 05/12/2026 | Threads (auto, 13h00) | A casa da infância encolhe com o tempo, e a gente só percebe que cresceu quando precisa abaixar para entrar. | infância/tempo | contemplativa | a gente | "A X da infância encolhe com o tempo, e a gente só percebe que Y quando Z" | o encolhimento da casa antiga como medida do quanto crescemos |
 | 136 | 06/12/2026 | X (manual, 12h) | A vergonha de errar em público dura semanas para quem errou e minutos para quem assistiu. | vergonha/exposição | observacional | impessoal | "A X de Y em público dura A para quem Z e B para quem W" | o erro pesa mais em quem o cometeu do que em quem viu |
 | 137 | 06/12/2026 | Threads (auto, 13h00) | Esperar o momento certo para recomeçar é só um jeito educado de continuar onde está. | recomeço/procrastinação | incisiva | impessoal | "Esperar o X para Y é só um jeito educado de Z" | esperar o momento ideal como adiamento disfarçado |
+| 138 | 07/12/2026 | X (manual, 12h) | Há cansaços que só aparecem quando a gente finalmente pode descansar. | corpo/descanso | contemplativa | a gente | "Há X que só aparecem quando a gente finalmente pode Y" | o cansaço acumulado só se revela quando a pressão cessa |
+| 139 | 07/12/2026 | Threads (auto, 13h00) | A gente aprende a ser pontual para os outros e continua atrasado para a própria vida. | tempo/vida adulta | incisiva | a gente | "A gente aprende a X para os outros e continua Y para a própria vida" | pontualidade com os outros versus adiar a própria vida |
 
 ## Banco de reserva (candidatas aprovadas não usadas)
 - "Há pedidos de desculpa que não pedem perdão. Só pedem que o assunto acabe." (relações; evitar até ~22/10, perto da 036 sobre desculpas)
