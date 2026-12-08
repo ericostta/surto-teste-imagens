@@ -309,3 +309,6 @@ Próxima: 086
 - NL-035 (enfileirada para 08/12/2026, 18h00, fila/20261208_1800_ninguemlegenda.png, feita no chat em 07/12): NA FOTO "Uma luz acesa na varanda em pleno dia." FORA "O filho avisou que só chega à noite. Ela acendeu às oito da manhã." Crítico v2.2 aprovada (88). Próxima edição: 036
 - 035 | 08/12/2026 | O banco do carona | oficina mecânica de bairro (Dione e Tavinho) | enfileirada no chat em 07/12 (trio z-image-turbo; 5 gerações; emblema do carro retocado na foto da direita)
 - Próxima edição: 036 (09/12/2026), película 035 | 036 | 037
+
+## PORQUE IMPORTA, nota de 07/12/2026
+- 047 (08/12/2026, 07h00, Dia da Justiça): manchete "1945.", cena de corredor de fórum com defensora e senhora no banco, gpt-image-2 (4 créditos), fonte STJ. Enfileirada em fila/20261208_0700_porqueimporta.png. A de 07/12 foi a 046 (informado por Eri).
