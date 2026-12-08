@@ -5,12 +5,12 @@ numero,data,estado,arquivo,texto,origem,observacao
 039,20261019,PUBLICADA,publicadas/20261019_1500_cartaz.png,todo mundo curte post sobre gentileza x mas ninguém dá bom dia no elevador,frases/registro-series.md,
 040,20261020,PUBLICADA,publicadas/20261020_1500_cartaz.png,hoje todo mundo cita poeta no stories x mas ninguém compra livro de poesia,frases/registro-series.md,
 041,20261021,PUBLICADA,publicadas/20261021_1500_cartaz.png,todo mundo jura que checa antes de repassar x mas encaminha antes de ler,frases/registro-series.md,
-042,20261022,VERIFICAR,,todo mundo pede escuta e paciência x mas completa a frase de quem gagueja,frases/registro-series.md,gerada à mão em 22/10 e entregue para postagem manual; publicação não confirmada
+042,20261022,PUBLICADA,,todo mundo pede escuta e paciência x mas completa a frase de quem gagueja,frases/registro-series.md,conferido no arquivo de Stories em 08/12/2026: publicada
 043,20261024,PUBLICADA,publicadas/20261024_1500_cartaz.png,hoje todo mundo defende a união entre as nações x mas bloqueia o primo no grupo,frases/registro-series.md,
 044,20261025,PUBLICADA,publicadas/20261025_1500_cartaz.png,todo mundo posta domingo de descanso x mas responde o grupo do trabalho,frases/registro-series.md,
 045,20261026,PUBLICADA,publicadas/20261026_1500_cartaz.png,todo mundo pede saúde e paz x mas marca reunião no único horário livre,frases/registro-series.md,
 046,20261027,PUBLICADA,publicadas/20261027_1500_cartaz.png,todo mundo pede feedback sincero x mas só suporta elogio,frases/registro-series.md,
-047,20261028,VERIFICAR,arquivo/20261028_1500_cartaz.png,todo mundo pede mais respeito x mas fura fila se ninguém vê,frases/registro-series.md,arquivo movido para arquivo/ no fim do teste do n8n; publicação não confirmada
+047,20261028,NAO_PUBLICADA,arquivo/20261028_1500_cartaz.png,todo mundo pede mais respeito x mas fura fila se ninguém vê,frases/registro-series.md,conferido no arquivo de Stories em 08/12/2026: não aparece no arquivo de Stories
 048,20261029,PUBLICADA,publicadas/20261029_1500_cartaz.png,hoje todo mundo posta livro bonito na estante x mas ninguém abre o que comprou,frases/registro-series.md,
 049,20261030,PUBLICADA,publicadas/20261030_1500_cartaz.png,hoje todo mundo parabeniza o comerciante x mas pechincha até o troco,frases/registro-series.md,
 050,20261031,PUBLICADA,publicadas/20261031_1500_cartaz.png,hoje todo mundo teme assombração x mas ignora o susto da fatura,frases/registro-series.md,

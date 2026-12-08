@@ -5,12 +5,12 @@ numero,data,estado,arquivo,texto,origem,observacao
 038,20261019,PUBLICADA,publicadas/20261019_1030_permissao.png,fica autorizado a chorar um sonho que não aconteceu,frases/registro-series.md,
 039,20261020,PUBLICADA,publicadas/20261020_1030_permissao.png,fica autorizado a decepcionar quem esperava outra versão,frases/registro-series.md,
 040,20261021,PUBLICADA,publicadas/20261021_1030_permissao.png,fica autorizado a receber cuidado sem dar nada em troca,frases/registro-series.md,
-041,20261022,VERIFICAR,,fica autorizado a guardar o que só você entende,frases/registro-series.md,gerada à mão em 22/10 e entregue para postagem manual; publicação não confirmada
+041,20261022,PUBLICADA,,fica autorizado a guardar o que só você entende,frases/registro-series.md,conferido no arquivo de Stories em 08/12/2026: publicada
 042,20261024,PUBLICADA,publicadas/20261024_1000_permissao.png,fica autorizado a sentir saudade de quem ainda vive,frases/registro-series.md,
 043,20261025,PUBLICADA,publicadas/20261025_1000_permissao.png,fica autorizado a não ter pressa de se reencontrar,frases/registro-series.md,
 044,20261026,PUBLICADA,publicadas/20261026_1000_permissao.png,fica autorizado a não explicar a sua tristeza,frases/registro-series.md,
 045,20261027,PUBLICADA,publicadas/20261027_1000_permissao.png,fica autorizado a recomeçar sem pedir desculpas pelo atraso,frases/registro-series.md,
-046,20261028,VERIFICAR,arquivo/20261028_1000_permissao.png,fica autorizado a não saber quem você será depois,frases/registro-series.md,arquivo movido para arquivo/ no fim do teste do n8n; publicação não confirmada
+046,20261028,NAO_PUBLICADA,arquivo/20261028_1000_permissao.png,fica autorizado a não saber quem você será depois,frases/registro-series.md,conferido no arquivo de Stories em 08/12/2026: não aparece no arquivo de Stories
 047,20261029,PUBLICADA,publicadas/20261029_1000_permissao.png,fica autorizado a ficar triste num dia bonito,frases/registro-series.md,
 048,20261030,PUBLICADA,publicadas/20261030_1000_permissao.png,fica autorizado a sentir medo de ser feliz,frases/registro-series.md,
 049,20261031,PUBLICADA,publicadas/20261031_1000_permissao.png,fica autorizado a lembrar sem querer voltar,frases/registro-series.md,

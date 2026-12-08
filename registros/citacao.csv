@@ -5,12 +5,12 @@ numero,data,estado,arquivo,texto,origem,observacao
 037,20261019,PUBLICADA,publicadas/20261019_1800_citacao.png,Comece de onde você está. Use o que você tem. Faça o que você puder.,frases/registro-series.md,
 038,20261020,PUBLICADA,publicadas/20261020_1800_citacao.png,O mais difícil é decidir agir. O resto é apenas tenacidade.,frases/registro-series.md,
 039,20261021,PUBLICADA,publicadas/20261021_1800_citacao.png,Muitos fracassos da vida são pessoas que não perceberam o quão perto estavam do sucesso quando desistiram.,frases/registro-series.md,
-040,20261022,VERIFICAR,,,frases/registro-series.md,gerada à mão em 22/10 e entregue para postagem manual; publicação não confirmada
+040,20261022,PUBLICADA,,,frases/registro-series.md,conferido no arquivo de Stories em 08/12/2026: publicada (Stephen Hawking)
 041,20261024,PUBLICADA,publicadas/20261024_1900_citacao.png,"Faça o seu pequeno bem onde você estiver; são esses pequenos bens, somados, que dominam o mundo.",frases/registro-series.md,
 042,20261025,PUBLICADA,publicadas/20261025_1900_citacao.png,Com as pessoas é como andar de bicicleta: só em movimento é possível manter o equilíbrio com tranquilidade.,frases/registro-series.md,
 043,20261026,PUBLICADA,publicadas/20261026_1900_citacao.png,"Pés, para que os quero, se tenho asas para voar?",frases/registro-series.md,
-044,20261027,VERIFICAR,arquivo/20261027_1900_citacao.png,Só os disciplinados na vida são livres.,frases/registro-series.md,arquivo movido para arquivo/ no fim do teste do n8n; publicação não confirmada
-045,20261028,VERIFICAR,arquivo/20261028_1900_citacao.png,Sempre tentou. Sempre falhou. Não importa. Tente de novo. Falhe de novo. Falhe melhor.,frases/registro-series.md,arquivo movido para arquivo/ no fim do teste do n8n; publicação não confirmada
+044,20261027,NAO_PUBLICADA,arquivo/20261027_1900_citacao.png,Só os disciplinados na vida são livres.,frases/registro-series.md,conferido no arquivo de Stories em 08/12/2026: não aparece no arquivo de Stories
+045,20261028,NAO_PUBLICADA,arquivo/20261028_1900_citacao.png,Sempre tentou. Sempre falhou. Não importa. Tente de novo. Falhe de novo. Falhe melhor.,frases/registro-series.md,conferido no arquivo de Stories em 08/12/2026: não aparece no arquivo de Stories
 046,20261029,PUBLICADA,publicadas/20261029_1900_citacao.png,"No meio do inverno, descobri enfim que havia em mim um verão invencível.",frases/registro-series.md,
 047,20261030,PUBLICADA,publicadas/20261030_1900_citacao.png,"Lute pelas coisas com que você se importa, mas faça isso de um jeito que leve os outros a se juntarem a você.",frases/registro-series.md,
 048,20261031,PUBLICADA,publicadas/20261031_1900_citacao.png,"Coragem é resistir ao medo, dominar o medo, e não ausência de medo.",frases/registro-series.md,
