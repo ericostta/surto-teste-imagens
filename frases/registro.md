@@ -1,6 +1,6 @@
 # Registro de frases (Threads & X) de @surtodelucidez
 
-Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 136.
+Fonte de verdade da numeração a partir de 17/10/2026. Próxima publicação: 142.
 Cada linha: número | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight central
 
 | nº | data | plataforma | frase | território | temperatura | perspectiva | estrutura | insight |
@@ -107,6 +107,8 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 | 137 | 06/12/2026 | Threads (auto, 13h00) | Esperar o momento certo para recomeçar é só um jeito educado de continuar onde está. | recomeço/procrastinação | incisiva | impessoal | "Esperar o X para Y é só um jeito educado de Z" | esperar o momento ideal como adiamento disfarçado |
 | 138 | 07/12/2026 | X (manual, 12h) | Há cansaços que só aparecem quando a gente finalmente pode descansar. | corpo/descanso | contemplativa | a gente | "Há X que só aparecem quando a gente finalmente pode Y" | o cansaço acumulado só se revela quando a pressão cessa |
 | 139 | 07/12/2026 | Threads (auto, 13h00) | A gente aprende a ser pontual para os outros e continua atrasado para a própria vida. | tempo/vida adulta | incisiva | a gente | "A gente aprende a X para os outros e continua Y para a própria vida" | pontualidade com os outros versus adiar a própria vida |
+| 140 | 08/12/2026 | X (manual, 12h) | Esperança, às vezes, é só deixar a luz da varanda acesa para alguém que talvez não venha. | espera/esperança | afetiva | impessoal | "X, às vezes, é só Y para alguém que talvez não Z" | esperança como gesto pequeno de espera |
+| 141 | 08/12/2026 | Threads (auto, 13h00) | Certos cheiros trazem de volta a casa inteira da infância, e é aí que a gente lembra quem morava nela. | memória/infância | afetiva | a gente | "Certos X trazem de volta Y, e é aí que a gente lembra Z" | o cheiro reabre a casa e lembra as pessoas que moravam nela |
 
 ## Banco de reserva (candidatas aprovadas não usadas)
 - "Há pedidos de desculpa que não pedem perdão. Só pedem que o assunto acabe." (relações; evitar até ~22/10, perto da 036 sobre desculpas)
