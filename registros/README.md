@@ -18,15 +18,15 @@ Colunas: `numero, data, estado, arquivo, texto, origem, observacao`
 |---|---|
 | RESERVADA | número reservado, arquivo na fila esperando o horário |
 | PUBLICADA | arquivo apareceu em publicadas/ ou Eri confirmou a postagem manual |
-| NAO_PUBLICADA | o horário passou e o arquivo não saiu da fila; o número fica registrado como não publicado e NÃO é reaproveitado |
+| NAO_PUBLICADA | número antigo (até 08/12/2026) de edição que não saiu; fica registrado e NÃO é reaproveitado, nada é renumerado |
 | VERIFICAR | situação incerta herdada da migração; Eri confirma |
 | APROVADA_SEM_CONFIRMACAO | série manual aprovada por Eri sem confirmação de postagem |
 | SEM_ARQUIVO | publicação manual sem arquivo no repositório (frase do X, por exemplo) |
 
 ## Regra de numeração (todas as séries, a partir de 08/12/2026)
 1. Ao gerar, reservar o próximo número = maior número da planilha + 1 e gravar a linha como RESERVADA.
-2. No início de cada execução da tarefa diária, rodar `python3 scripts/registros/verificar_registros.py --corrigir`: ele passa para PUBLICADA o que o n8n já moveu para publicadas/ e para NAO_PUBLICADA o que venceu na fila.
-3. Números já publicados nunca são renumerados. Números de edições não publicadas ficam registrados como NAO_PUBLICADA (decisão de Eri, 08/12/2026).
+2. No início de cada execução da tarefa diária, rodar `python3 scripts/registros/verificar_registros.py --corrigir`: ele passa para PUBLICADA o que o n8n já moveu para publicadas/ e LIBERA o número da reserva que venceu sem publicar (a linha sai e o número volta a ser o próximo).
+3. Número só com publicação (decisão de Eri, 08/12/2026): daqui para frente, edição que não sai devolve o número. Números já publicados nunca são renumerados, e os pulos antigos ficam registrados como NAO_PUBLICADA. Se uma reserva vencer quando já existe número maior depois dela, ela vira NAO_PUBLICADA e o caso vai para Eri (não se renumera nada).
 4. Arquivo vencido na fila vai para arquivo/fila-vencida/ com o nome da pasta de origem como prefixo. Nada é apagado.
 5. Postagem manual (feita por Eri fora da fila) é registrada assim que ela confirmar.
 

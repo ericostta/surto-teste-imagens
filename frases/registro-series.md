@@ -4,7 +4,7 @@
 
 Atualizar a cada execução da tarefa diária. A memória do Eri (/areas/instagram-crescimento.md) tem o histórico completo de clusters antigos; este arquivo vale para a numeração e para os temas mais recentes.
 
-## Círculo Tipográfico (janela 09h00, arquivo fila/AAAAMMDD_0900_circulo.png)
+## Círculo Tipográfico (janela 08h00, arquivo fila/AAAAMMDD_0800_circulo.png; até 07/12 era 09h00)
 Última edição gerada: 039 (17/10/2026, publicada manualmente pelo Eri às ~11h30 por ter faltado a da manhã)
 - 039: "A pressa de chegar esconde o caminho que você já fez; ..." insight: parar para reconhecer o caminho já percorrido antes de seguir com pressa. 40 palavras, última linha "EM PAZ."
 Última edição gerada: 040 (18/10/2026)
@@ -60,7 +60,7 @@ Atualizar a cada execução da tarefa diária. A memória do Eri (/areas/instagr
 - 089 (08/12/2026, terça): "Terça não pede grande virada. Às vezes coragem é só continuar, com calma, aquilo que você começou quando ninguém olhava, e confiar que o esforço silencioso também deixa marca. Respire e siga no seu ritmo, em paz." insight: continuar em silêncio sem grande virada (36 palavras, 11 linhas). Arquivo fila/20261208_0800_circulo.png.
 Próxima: 090
 
-## Permissão do Dia (janela 10h30, arquivo fila/AAAAMMDD_1030_permissao.png)
+## Permissão do Dia (janela 10h00, arquivo fila/AAAAMMDD_1000_permissao.png; até 07/12 era 10h30)
 Última edição gerada: 036 (17/10/2026, publicada manualmente pelo Eri às ~11h30)
 - 036: "fica autorizado a esquecer o que já pesa demais", cláusula "soltar uma mágoa antiga não trai quem você foi quando a sentiu". insight: soltar mágoa antiga sem trair quem se foi.
 Última edição gerada: 037 (18/10/2026)
@@ -143,7 +143,7 @@ Próxima: 087
 Última edição gerada: 085 (07/12/2026), paleta amarelo/azul: "todo mundo ama o pisca-pisca de natal x até chegar a conta de luz" (sem citar pessoa; 60 caracteres, 14 palavras; arquivo fila/20261207_1500_cartaz.png). Próxima: 086 (evitar amarelo/azul).
 Última edição gerada: 086 (08/12/2026), paleta rosa/creme: "todo mundo faz balanço do ano x mas ninguém confere o saldo da paciência" (sem citar pessoa; 70 caracteres, 13 palavras; arquivo fila/20261208_1500_cartaz.png). Próxima: 087 (evitar rosa/creme).
 
-## Citação de Autoridade (janela 18h00, arquivo fila/AAAAMMDD_1800_citacao.png)
+## Citação de Autoridade (janela 19h00, arquivo fila/AAAAMMDD_1900_citacao.png; até 07/12 era 18h00)
 - Citação 036 (18/10/2026): Louis Pasteur (cientista, França), "Minha força reside unicamente na minha tenacidade." (original: "My strength lies solely in my tenacity"; verificada em duas fontes, everitas.rmcalumni.ca e conradaskland.com). Próxima: 037.
 - Citação 037 (19/10/2026): Arthur Ashe (tenista, Estados Unidos), "Comece de onde você está. Use o que você tem. Faça o que você puder." (original: "Start where you are. Use what you have. Do what you can."; verificada em várias fontes, rightattitudes, quotewise, thegoodenergydaily). Próxima: 038.
 - Citação 038 (20/10/2026): Amelia Earhart (aviadora, Estados Unidos), "O mais difícil é decidir agir. O resto é apenas tenacidade." (original: "The most difficult thing is the decision to act, the rest is merely tenacity"; verificada em badassoftheweek.com e njmastro.com). Próxima: 039.

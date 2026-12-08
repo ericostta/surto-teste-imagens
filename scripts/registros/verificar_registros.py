@@ -7,7 +7,9 @@ Uso:
 
 Transições seguras (com --corrigir):
   RESERVADA -> PUBLICADA      quando o arquivo da edição aparece em publicadas/
-  RESERVADA -> NAO_PUBLICADA  quando a data passou e o arquivo continua na fila
+  reserva vencida no fim da numeração -> linha removida, número LIBERADO
+    (regra "número só com publicação", Eri 08/12/2026)
+  reserva vencida com número maior depois dela -> NAO_PUBLICADA (e relata)
 Problemas relatados (nunca corrigidos sozinhos):
   número repetido; número pulado; duas edições automáticas no mesmo dia;
   arquivo publicado sem linha no registro; linha PUBLICADA cujo arquivo não está em publicadas/;
@@ -72,19 +74,31 @@ def main():
             for a in pub["publicadas"]:
                 if a.split(".")[0].endswith("_" + suf) and a not in registrados and a[:8] >= "20261016" and f"publicadas/{a}" not in excecoes:
                     problemas.append(f"{serie}: publicado sem registro: publicadas/{a}")
-        for l in linhas:
+        # Regra "número só com publicação" (Eri, 08/12/2026): reserva vencida e não
+        # publicada no FIM da numeração é liberada (a linha sai e o número volta a
+        # ser o próximo). Se já houver número maior depois dela, não dá para liberar
+        # sem renumerar, então fica NAO_PUBLICADA e o caso é relatado.
+        liberar = []
+        for l in sorted(linhas, key=lambda x: int(x["numero"]) if x["numero"].isdigit() else -1, reverse=True):
             arq = os.path.basename(l["arquivo"])
             publicado = any(arq in s for s in pub.values()) if arq else False
-            na_fila = any(arq in s for s in fila.values()) if arq else False
             if l["estado"] == "RESERVADA" and publicado:
                 mudancas.append(f"{serie} {l['numero']}: RESERVADA -> PUBLICADA")
                 l["estado"] = "PUBLICADA"
                 l["arquivo"] = next(f"{p}/{arq}" for p, s in pub.items() if arq in s)
-            elif l["estado"] == "RESERVADA" and na_fila and l["data"] < HOJE:
-                mudancas.append(f"{serie} {l['numero']}: RESERVADA -> NAO_PUBLICADA (data vencida na fila)")
-                l["estado"] = "NAO_PUBLICADA"
+            elif l["estado"] == "RESERVADA" and l["data"] < HOJE:
+                maiores = [x for x in linhas if x is not l and x not in liberar
+                           and x["numero"].isdigit() and int(x["numero"]) > int(l["numero"])]
+                if not maiores:
+                    liberar.append(l)
+                    mudancas.append(f"{serie} {l['numero']}: reserva vencida e não publicada, número LIBERADO para a próxima edição")
+                else:
+                    l["estado"] = "NAO_PUBLICADA"
+                    mudancas.append(f"{serie} {l['numero']}: RESERVADA -> NAO_PUBLICADA (já existe número maior, não dá para liberar sem renumerar)")
+                    problemas.append(f"{serie} {l['numero']}: reserva vencida no meio da numeração, avisar Eri")
             elif l["estado"] == "PUBLICADA" and arq and not publicado and suf:
                 problemas.append(f"{serie} {l['numero']}: marcada PUBLICADA mas {arq} não está em publicadas/")
+        linhas = [l for l in linhas if l not in liberar]
         if corrigir and mudancas and campos:
             with open(caminho, "w", newline="", encoding="utf-8") as f:
                 w = csv.DictWriter(f, fieldnames=campos)
