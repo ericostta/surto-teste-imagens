@@ -1,0 +1,36 @@
+numero,data,estado,arquivo,texto,origem,observacao
+001,20261103,PUBLICADA,publicadas/20261103_1800_ninguemlegenda.png,guarda-chuva secando,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+002,20261104,PUBLICADA,publicadas/20261104_1800_ninguemlegenda.png,carteira escolar riscada,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+003,20261105,PUBLICADA,publicadas/20261105_1800_ninguemlegenda.png,banco gasto de corredor escolar,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+004,20261106,NAO_PUBLICADA,arquivo/fila-vencida/fila_20261106_1800_ninguemlegenda.png,despertador parado sobre a geladeira,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO (DIVERGENTE: arquivo não está em publicadas/) arquivo vencido na fila; movido para arquivo/fila-vencida/ em 08/12/2026
+005,20261107,PUBLICADA,publicadas/20261107_1800_ninguemlegenda.png,pote de sorvete guardando botões,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+006,20261108,PUBLICADA,publicadas/20261108_1800_ninguemlegenda.png,chinelo grande na porta,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+007,20261109,PUBLICADA,publicadas/20261109_1800_ninguemlegenda.png,chave no prego e samambaia,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+008,20261110,PUBLICADA,publicadas/20261110_1800_ninguemlegenda.png,escada encostada no muro,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+009,20261111,PUBLICADA,publicadas/20261111_1800_ninguemlegenda.png,tigela de ração na varanda,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+010,20261112,PUBLICADA,publicadas/20261112_1800_ninguemlegenda.png,sapatos sociais engraxados atrás da porta,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+011,20261113,PUBLICADA,publicadas/20261113_1800_ninguemlegenda.png,cadeira guardando vaga na rua,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+012,20261114,PUBLICADA,publicadas/20261114_1800_ninguemlegenda.png,mala fechada junto à porta,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+013,20261115,PUBLICADA,publicadas/20261115_1800_ninguemlegenda.png,marmita a mais na portaria,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+014,20261116,PUBLICADA,publicadas/20261116_1800_ninguemlegenda.png,quadro torto na parede,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+015,20261117,PUBLICADA,publicadas/20261117_1800_ninguemlegenda.png,batente com riscos de altura,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+016,20261118,PUBLICADA,publicadas/20261118_1800_ninguemlegenda.png,caixa de ferramentas sobre a máquina de lavar,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+017,20261119,PUBLICADA,publicadas/20261119_1800_ninguemlegenda.png,cerca de arame com vão embaixo,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+018,20261120,PUBLICADA,publicadas/20261120_1800_ninguemlegenda.png,prato coberto sobre o fogão,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+019,20261121,PUBLICADA,publicadas/20261121_1800_ninguemlegenda.png,guarda-sol fechado na varanda,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+020,20261122,PUBLICADA,publicadas/20261122_1800_ninguemlegenda.png,lanterna ao lado da cama,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+021,20261123,PUBLICADA,publicadas/20261123_1800_ninguemlegenda.png,sofá com manta e travesseiro,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+022,20261124,PUBLICADA,publicadas/20261124_1800_ninguemlegenda.png,bicicleta infantil na garagem,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+023,20261125,PUBLICADA,publicadas/20261125_1800_ninguemlegenda.png,garrafa térmica sobre a mesa da cozinha,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+024,20261126,PUBLICADA,publicadas/20261126_1800_ninguemlegenda.png,manjericão no peitoril do corredor,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+025,20261127,PUBLICADA,publicadas/20261127_1800_ninguemlegenda.png,telefone fixo no aparador,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+026,20261128,PUBLICADA,publicadas/20261128_1800_ninguemlegenda.png,caixa de papelão aberta no canto da sala,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+027,20261129,PUBLICADA,publicadas/20261129_1800_ninguemlegenda.png,fita crepe marcando o sofá futuro,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+028,20261130,PUBLICADA,publicadas/20261130_1800_ninguemlegenda.png,panela de pressão com válvula trocada,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+029,20261201,PUBLICADA,publicadas/20261201_1800_ninguemlegenda.png,papel dobrado calçando pé de mesa,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+030,20261202,PUBLICADA,publicadas/20261202_1800_ninguemlegenda.png,caneca com alça colada sobre a pia,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+031,20261203,PUBLICADA,publicadas/20261203_1800_ninguemlegenda.png,celular virado para baixo,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+032,20261204,PUBLICADA,publicadas/20261204_1800_ninguemlegenda.png,bola de futebol murcha no quintal,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+033,20261205,PUBLICADA,publicadas/20261205_1800_ninguemlegenda.png,bacia azul de plástico no quintal,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+034,20261206,PUBLICADA,publicadas/20261206_1800_ninguemlegenda.png,planta de plástico borrifada todo dia,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
+035,20261208,RESERVADA,fila/20261208_1800_ninguemlegenda.png,luz acesa na varanda de dia,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: RESERVADO

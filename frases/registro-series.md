@@ -1,4 +1,6 @@
-# Registro das séries geradas automaticamente (fonte de verdade da numeração)
+# Registro das séries geradas automaticamente (HISTÓRICO DETALHADO)
+
+> A partir de 08/12/2026 a numeração oficial e o estado de cada edição ficam em `registros/<serie>.csv` (ver registros/README.md). Este arquivo continua recebendo o detalhe editorial (texto completo, insight, notas técnicas), mas o número só vale se estiver na planilha. Horários atuais da grade: Bom Dia 06h, Porque Importa 07h, Círculo 08h, Permissão 10h, Cena Cortada 11h, frase 13h, Cartaz 15h, Ninguém Legenda 18h, Citação 19h.
 
 Atualizar a cada execução da tarefa diária. A memória do Eri (/areas/instagram-crescimento.md) tem o histórico completo de clusters antigos; este arquivo vale para a numeração e para os temas mais recentes.
 

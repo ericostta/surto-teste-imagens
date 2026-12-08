@@ -1,0 +1,38 @@
+# Registros oficiais do @surtodelucidez
+
+Decisão de Eri em 08/12/2026: esta pasta é a ÚNICA fonte de verdade da numeração e do estado de todas as séries.
+A memória do Claude não guarda mais contadores. As cópias de registro dentro das skills são só exemplo.
+`frases/registro-series.md` e `frases/registro.md` ficam como histórico detalhado (texto, insight, notas técnicas), mas o número oficial é o daqui.
+
+## Uma planilha por série
+circulo, permissao, cartaz, citacao, bomdia, porqueimporta, cenacortada, ninguemlegenda, frases (X e Threads),
+cenaboteriana, confessa, acervodouso, quaseouvido. Séries futuras ganham a sua planilha no mesmo formato.
+
+Colunas: `numero, data, estado, arquivo, texto, origem, observacao`
+- `data`: AAAAMMDD do dia de publicação previsto.
+- `arquivo`: caminho no repositório (fila/, publicadas/, arquivo/fila-vencida/). Vazio quando a publicação é manual fora da fila.
+- `texto`: resumo curto (frase, manchete ou tema). O texto completo continua no registro detalhado da série.
+
+## Estados
+| Estado | Significado |
+|---|---|
+| RESERVADA | número reservado, arquivo na fila esperando o horário |
+| PUBLICADA | arquivo apareceu em publicadas/ ou Eri confirmou a postagem manual |
+| NAO_PUBLICADA | o horário passou e o arquivo não saiu da fila; o número fica registrado como não publicado e NÃO é reaproveitado |
+| VERIFICAR | situação incerta herdada da migração; Eri confirma |
+| APROVADA_SEM_CONFIRMACAO | série manual aprovada por Eri sem confirmação de postagem |
+| SEM_ARQUIVO | publicação manual sem arquivo no repositório (frase do X, por exemplo) |
+
+## Regra de numeração (todas as séries, a partir de 08/12/2026)
+1. Ao gerar, reservar o próximo número = maior número da planilha + 1 e gravar a linha como RESERVADA.
+2. No início de cada execução da tarefa diária, rodar `python3 scripts/registros/verificar_registros.py --corrigir`: ele passa para PUBLICADA o que o n8n já moveu para publicadas/ e para NAO_PUBLICADA o que venceu na fila.
+3. Números já publicados nunca são renumerados. Números de edições não publicadas ficam registrados como NAO_PUBLICADA (decisão de Eri, 08/12/2026).
+4. Arquivo vencido na fila vai para arquivo/fila-vencida/ com o nome da pasta de origem como prefixo. Nada é apagado.
+5. Postagem manual (feita por Eri fora da fila) é registrada assim que ela confirmar.
+
+## Exceções conhecidas
+`excecoes.csv` lista publicações que não têm número e aguardam decisão de Eri. O verificador não as acusa de novo.
+
+## Scripts
+- `scripts/registros/verificar_registros.py`: conferência diária (relata; com `--corrigir`, aplica só as transições seguras).
+- `scripts/registros/migrar_registros.py`: migração única de 08/12/2026, guardada para auditoria. Não rodar de novo depois que as planilhas passarem a ser editadas diretamente.

@@ -1,0 +1,71 @@
+numero,data,estado,arquivo,texto,origem,observacao
+001,20260923,VERIFICAR,,despertador,memória do Claude,edição anterior ao registro do repositório
+002,20260928,VERIFICAR,,xícara de café,memória do Claude,edição anterior ao registro do repositório
+003,20260929,VERIFICAR,,óculos sobre livro,memória do Claude,edição anterior ao registro do repositório
+004,20261004,VERIFICAR,,chaves,memória do Claude,edição anterior ao registro do repositório
+005,20261005,VERIFICAR,,cadeira de madeira,memória do Claude,edição anterior ao registro do repositório
+006,20261006,VERIFICAR,,mochila de lona,memória do Claude,edição anterior ao registro do repositório
+007,20261007,VERIFICAR,,regador,memória do Claude,edição anterior ao registro do repositório
+008,20261008,PUBLICADA,,tênis sobre sisal,memória do Claude,edição anterior ao registro do repositório
+009,20261009,PUBLICADA,,copo com água,memória do Claude,edição anterior ao registro do repositório
+010,20261010,PUBLICADA,,caderno kraft,memória do Claude,edição anterior ao registro do repositório
+011,20261011,PUBLICADA,,toalha dobrada,memória do Claude,edição anterior ao registro do repositório
+012,20261012,PUBLICADA,,chinelos de couro,memória do Claude,edição anterior ao registro do repositório
+013,20261013,PUBLICADA,,chapéu de palha,memória do Claude,edição anterior ao registro do repositório
+014,20261014,PUBLICADA,,jarro de cerâmica,memória do Claude,edição anterior ao registro do repositório
+015,20261015,PUBLICADA,,garrafa térmica,memória do Claude,edição anterior ao registro do repositório
+016,20261016,PUBLICADA,,cesto de vime,memória do Claude,edição anterior ao registro do repositório
+017,20261017,PUBLICADA,,tigela,memória do Claude,edição anterior ao registro do repositório
+018,20261018,PUBLICADA,,novelo de lã,memória do Claude,edição anterior ao registro do repositório
+019,20261019,PUBLICADA,,suculenta,memória do Claude,edição anterior ao registro do repositório
+020,20261020,PUBLICADA,,botas de trabalho,memória do Claude,edição anterior ao registro do repositório
+021,20261021,PUBLICADA,,guarda-chuva fechado,memória do Claude,edição anterior ao registro do repositório
+022,20261022,PUBLICADA,,chaleira esmaltada,memória do Claude,edição anterior ao registro do repositório
+023,20261023,PUBLICADA,,pão rústico,memória do Claude,edição anterior ao registro do repositório
+024,20261024,PUBLICADA,,sábado sem cobrança,memória do Claude,edição anterior ao registro do repositório
+025,20261025,PUBLICADA,,travesseiro,memória do Claude,edição anterior ao registro do repositório
+026,20261026,PUBLICADA,,tapete de ioga,memória do Claude,edição anterior ao registro do repositório
+027,20261027,PUBLICADA,,marmita de alumínio,memória do Claude,edição anterior ao registro do repositório
+028,20261028,VERIFICAR,,sem registro na memória,memória do Claude,edição anterior ao registro do repositório
+029,20261029,VERIFICAR,,sem registro na memória,memória do Claude,edição anterior ao registro do repositório
+030,20261030,PUBLICADA,,copo com água,memória do Claude,edição anterior ao registro do repositório
+031,20261031,VERIFICAR,,luvas de jardinagem,memória do Claude,edição anterior ao registro do repositório
+032,20261101,VERIFICAR,,meias de lã,memória do Claude,edição anterior ao registro do repositório
+033,20261102,PUBLICADA,,caixa de madeira,memória do Claude,edição anterior ao registro do repositório
+034,20261103,PUBLICADA,publicadas/20261103_0600_bomdia.png,xícara verde-sálvia,memória do Claude,edição anterior ao registro do repositório
+035,20261104,PUBLICADA,,tigela com colher (postada à mão por Eri),memória do Claude,edição anterior ao registro do repositório
+036,20261105,PUBLICADA,publicadas/20261105_0600_bomdia.png,"Quinta-feira costuma ser o dia em que a semana cobra a conta. Faça o que couber, sem pedir desculpa pelo resto.",frases/registro-series.md,
+037,20261106,PUBLICADA,publicadas/20261106_0600_bomdia.png,Sexta-feira não pede que você feche tudo. Feche o que já deu e deixe o resto esperar a semana que vem.,frases/registro-series.md,
+038,20261107,PUBLICADA,publicadas/20261107_0600_bomdia.png,Sábado é o dia em que a pressa pede licença. Aproveite para escolher com calma o que ainda vale o seu esforço.,frases/registro-series.md,
+039,20261108,PUBLICADA,publicadas/20261108_0600_bomdia.png,"Domingo não precisa ser o ensaio da segunda-feira. Deixe o dia ser inteiro, sem pagar adiantado a ansiedade da semana.",frases/registro-series.md,
+040,20261109,PUBLICADA,publicadas/20261109_0600_bomdia.png,Nem toda segunda exige pressa. Comece pelo que importa e deixe o resto entrar no seu ritmo.,frases/registro-series.md,
+041,20261110,PUBLICADA,publicadas/20261110_0600_bomdia.png,Terça-feira já sabe o que a segunda deixou pendente. Resolva um pedaço hoje e deixe o outro esperar sem pesar.,frases/registro-series.md,
+042,20261111,PUBLICADA,publicadas/20261111_0600_bomdia.png,"Quarta-feira é o meio do caminho, não a linha de chegada. Descanse o olhar e escolha o que merece a sua segunda metade.",frases/registro-series.md,
+043,20261112,PUBLICADA,publicadas/20261112_0600_bomdia.png,"Falta pouco para o fim da semana, e tudo bem não ter dado conta de tudo. Escolha o que merece o seu cuidado hoje.",frases/registro-series.md,
+044,20261113,PUBLICADA,publicadas/20261113_0600_bomdia.png,Hoje é dia de fechar a semana com generosidade. Agradeça o que andou e perdoe o que ficou para trás.,frases/registro-series.md,
+045,20261114,PUBLICADA,publicadas/20261114_0600_bomdia.png,Nem todo sábado precisa render história. Deixe um pedaço do dia sem dono e veja o que cabe nele.,frases/registro-series.md,
+046,20261115,PUBLICADA,publicadas/20261115_0600_bomdia.png,"Antes de a semana pedir qualquer coisa, o dia ainda é seu. Escolha com calma o que quer guardar dele.",frases/registro-series.md,
+047,20261116,PUBLICADA,publicadas/20261116_0600_bomdia.png,"Há semanas que começam sem pedir licença. Esta pode começar do seu jeito, no seu tempo.",frases/registro-series.md,
+048,20261117,PUBLICADA,publicadas/20261117_0600_bomdia.png,Uma semana que começou torta ainda tem tempo de se acertar. Escolha uma coisa só e faça inteira.,frases/registro-series.md,
+049,20261118,PUBLICADA,publicadas/20261118_0600_bomdia.png,"Ninguém atravessa a semana inteira no mesmo ritmo. Hoje, escolha o que merece a sua energia e solte o resto sem culpa.",frases/registro-series.md,
+050,20261119,PUBLICADA,publicadas/20261119_0600_bomdia.png,"Há manhãs em que o corpo acorda antes da vontade. Não é preguiça, é o tempo que a gente leva para se alcançar por dentro.",frases/registro-series.md,
+051,20261120,PUBLICADA,publicadas/20261120_0600_bomdia.png,"Hoje o relógio afrouxa, e dá para ouvir o que a pressa vinha abafando. Escolha com calma o que merece continuar com você.",frases/registro-series.md,
+052,20261121,PUBLICADA,publicadas/20261121_0600_bomdia.png,Sábado não cobra pressa de ninguém. Escolha com calma o que merece o seu dia e deixe o resto esperar.,frases/registro-series.md,
+053,20261122,PUBLICADA,publicadas/20261122_0600_bomdia.png,O domingo guarda um silêncio que a semana não sabe imitar. Fique nele um pouco antes de decidir o que fazer do resto.,frases/registro-series.md,
+054,20261123,PUBLICADA,publicadas/20261123_0600_bomdia.png,"Comece a semana pelo que é possível, não pelo que é perfeito. O resto chega no tempo que precisar.",frases/registro-series.md,
+055,20261124,PUBLICADA,publicadas/20261124_0600_bomdia.png,"Ninguém espera muito de uma terça, e é por isso que ela surpreende. Dê ao dia a chance de ser mais do que o previsto.",frases/registro-series.md,
+056,20261125,PUBLICADA,publicadas/20261125_0600_bomdia.png,Metade da semana já passou sem pedir licença. Use o que sobrou dela para escolher com calma o que vale ficar.,frases/registro-series.md,
+057,20261126,PUBLICADA,publicadas/20261126_0600_bomdia.png,"Antes de a semana acabar, ainda dá tempo de uma escolha que seja só sua. Faça-a hoje, sem plateia e sem pressa.",frases/registro-series.md,
+058,20261127,PUBLICADA,publicadas/20261127_0600_bomdia.png,"Nem tudo que vale a pena vem com desconto. Hoje, escolha com calma o que merece o seu tempo, e deixe a pressa na vitrine.",frases/registro-series.md,
+059,20261128,PUBLICADA,publicadas/20261128_0600_bomdia.png,Hoje a única cobrança possível é a que você mesmo inventar. Dê uma folga a esse chefe interno e escolha só o que for seu.,frases/registro-series.md,
+060,20261129,PUBLICADA,publicadas/20261129_0600_bomdia.png,"Domingo de fim de mês não pede balanço, só fôlego. Respire antes de decidir qual semana você quer começar.",frases/registro-series.md,
+061,20261130,PUBLICADA,publicadas/20261130_0600_bomdia.png,Último dia do mês não pede resumo. Pede só que você escolha uma coisa para levar a dezembro.,frases/registro-series.md,
+062,20261201,PUBLICADA,publicadas/20261201_0600_bomdia.png,Dezembro não chega cobrando balanço. Chega só oferecendo o primeiro dia de um mês que ainda está inteiro.,frases/registro-series.md,
+063,20261202,PUBLICADA,publicadas/20261202_0600_bomdia.png,"Quarta-feira não promete recomeço, só um meio de caminho. Use-o para escolher uma coisa que ainda dá tempo de mudar.",frases/registro-series.md,
+064,20261203,PUBLICADA,publicadas/20261203_0600_bomdia.png,"Quinta-feira já conhece o peso da semana. Hoje, tire de cima de você uma exigência que ninguém fez e siga mais leve.",frases/registro-series.md,
+065,20261204,PUBLICADA,publicadas/20261204_0600_bomdia.png,"Se a semana pesou, a sexta ainda deixa escolher com que peso você entra no fim de semana. Escolha o mais leve.",frases/registro-series.md,
+066,20261205,PUBLICADA,publicadas/20261205_0600_bomdia.png,Sábado não precisa render nada. Pode ser só o dia em que ninguém espera mais de você do que você mesmo espera.,frases/registro-series.md,
+067,20261206,PUBLICADA,publicadas/20261206_0600_bomdia.png,"Antes que a semana comece a pedir, o domingo ainda deixa você perguntar o que quer levar para ela. Leve só o que couber com leveza.",frases/registro-series.md,
+068,20261207,PUBLICADA,publicadas/20261207_0600_bomdia.png,"Ninguém inaugura a semana pronto. Comece com o que tiver, e deixe o resto se arrumar pelo caminho.",frases/registro-series.md,
+069,20261208,RESERVADA,fila/20261208_0600_bomdia.png,NÃO GERADA,frases/registro-series.md,
+070,20261209,RESERVADA,fila/20261209_0600_bomdia.png,"Quarta é o meio do caminho, e o meio costuma ser onde a gente mais duvida. Duvidar não é desistir, é só conferir a rota antes de seguir.",frases/registro-series.md,
