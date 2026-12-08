@@ -33,4 +33,4 @@ numero,data,estado,arquivo,texto,origem,observacao
 032,20261204,PUBLICADA,publicadas/20261204_1800_ninguemlegenda.png,bola de futebol murcha no quintal,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
 033,20261205,PUBLICADA,publicadas/20261205_1800_ninguemlegenda.png,bacia azul de plástico no quintal,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
 034,20261206,PUBLICADA,publicadas/20261206_1800_ninguemlegenda.png,planta de plástico borrifada todo dia,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: PUBLICADO
-035,20261208,RESERVADA,fila/20261208_1800_ninguemlegenda.png,luz acesa na varanda de dia,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: RESERVADO
+035,20261208,PUBLICADA,publicadas/20261208_1800_ninguemlegenda.png,luz acesa na varanda de dia,ninguem-legenda/producao/registro_producao.csv,estado na planilha antiga: RESERVADO
