@@ -1,0 +1,15 @@
+# Palavras corretas em português que o dicionário do pyspellchecker não conhece.
+# Uma por linha, em minúsculas. Só acrescente depois de conferir a grafia.
+planejou
+planeja
+bagunça
+garçom
+tênis
+cômodo
+trêmula
+decepcionar
+parabeniza
+boleto
+contato
+registro
+sálvia

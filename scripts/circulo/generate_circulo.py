@@ -20,7 +20,16 @@ Como o círculo é garantido:
 Uso:
   python3 generate_circulo.py "mensagem do dia..." --edicao 089 \
       --italico "calma,tudo,duas,culpa,paz" --out saida.png
-  Opções: --tema vermelho|preto (padrão vermelho), --curvatura 0.35
+  Opções: --tema vermelho|preto (padrão vermelho), --curvatura 0.35,
+          --confirmo "palavra1,palavra2" (palavras fora do dicionário já conferidas)
+
+Revisão de texto (antes de qualquer desenho; a postagem é automática):
+  - travessão, espaço duplo, espaço antes de pontuação, palavra repetida em
+    sequência, aspas ou parênteses desbalanceados, falta de ponto final;
+  - cada letra precisa existir nas duas fontes (nada de caixinha vazia);
+  - corretor ortográfico pt-BR (pyspellchecker): toda palavra desconhecida
+    para a geração, a menos que esteja em references/palavras_validadas.txt
+    ou seja passada em --confirmo DEPOIS de conferida pelo agente.
 """
 import argparse, math, os, re, sys
 import numpy as np
@@ -187,6 +196,52 @@ def contorno(mb):
     r = np.sqrt(((xs + 0.5) / n * 2 - 1) ** 2 + ((ys + 0.5) / n * 2 - 1) ** 2)
     return float(r.max())
 
+VALIDADAS = os.path.join(AQUI, "..", "references", "palavras_validadas.txt")
+
+def revisar_texto(texto, confirmadas):
+    erros = []
+    if "\u2014" in texto or "\u2013" in texto:
+        erros.append("tem travessão ou meia-risca: reescreva sem eles")
+    if "  " in texto:
+        erros.append("espaço duplo")
+    if re.search(r"\s[,.;:!?]", texto):
+        erros.append("espaço antes de pontuação")
+    if re.search(r"[,.;:!?](?=[^\s.\"”)])", texto):
+        erros.append("falta espaço depois de pontuação")
+    if not re.search(r"[.!?]$", texto):
+        erros.append("o texto não termina com ponto final")
+    ps = re.findall(r"[a-zà-ÿ]+", texto)
+    for a, b in zip(ps, ps[1:]):
+        if a == b:
+            erros.append(f"palavra repetida em sequência: {a} {a}")
+    for x, y in ("()", "“”"):
+        if texto.count(x) != texto.count(y):
+            erros.append(f"{x}{y} desbalanceados")
+    try:
+        from fontTools.ttLib import TTFont
+    except ImportError:
+        erros.append("instale: pip install fonttools --break-system-packages")
+        return erros, []
+    for fp in (REG, ITA):
+        cm = TTFont(fp).getBestCmap()
+        faltam = sorted({c for c in texto if not c.isspace() and ord(c) not in cm})
+        if faltam:
+            erros.append(f"letras sem desenho na fonte {os.path.basename(fp)}: {faltam}")
+    duvidas = []
+    try:
+        from spellchecker import SpellChecker
+    except ImportError:
+        erros.append("instale o corretor: pip install pyspellchecker --break-system-packages")
+    else:
+        sp = SpellChecker(language="pt")
+        validas = set()
+        if os.path.exists(VALIDADAS):
+            validas = {l.strip().lower() for l in open(VALIDADAS, encoding="utf-8") if l.strip() and not l.startswith("#")}
+        for w in re.findall(r"[a-zà-ÿ]+", texto):
+            if w not in sp and w not in validas and w not in confirmadas:
+                duvidas.append(w)
+    return erros, sorted(set(duvidas))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("mensagem")
@@ -195,6 +250,7 @@ def main():
     ap.add_argument("--italico", default="", help="palavras em itálico, separadas por vírgula")
     ap.add_argument("--tema", default="vermelho", choices=TEMAS)
     ap.add_argument("--curvatura", type=float, default=0.35)
+    ap.add_argument("--confirmo", default="", help="palavras fora do dicionário já conferidas, separadas por vírgula")
     a = ap.parse_args()
 
     texto = a.mensagem.strip().strip("“”\"").strip().lower()
@@ -205,6 +261,15 @@ def main():
     faltando = [w for w in enfase if w not in {chave(p) for p in palavras}]
     if faltando:
         sys.exit(f"REPROVADO: palavras de itálico ausentes do texto: {faltando}")
+
+    erros, duvidas = revisar_texto(texto, {chave(w) for w in a.confirmo.split(",") if w.strip()})
+    if erros:
+        sys.exit("REPROVADO NA REVISÃO: " + "; ".join(erros) + ". Corrija o texto. Nada foi salvo.")
+    if duvidas:
+        sys.exit("REVISÃO PENDENTE: palavras fora do dicionário: " + ", ".join(duvidas) +
+                 ". Confira CADA uma (grafia, acento, hífen; na dúvida pesquise ou troque a palavra). "
+                 "Só se estiver 100% correta, rode de novo com --confirmo \"" + ",".join(duvidas) + "\". Nada foi salvo.")
+    print("revisão de texto: OK (pontuação, letras da fonte e ortografia)")
 
     lay = Layout(palavras, enfase)
     Dt = D * TEXTO_D
