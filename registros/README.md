@@ -36,3 +36,6 @@ Colunas: `numero, data, estado, arquivo, texto, origem, observacao`
 ## Scripts
 - `scripts/registros/verificar_registros.py`: conferência diária (relata; com `--corrigir`, aplica só as transições seguras).
 - `scripts/registros/migrar_registros.py`: migração única de 08/12/2026, guardada para auditoria. Não rodar de novo depois que as planilhas passarem a ser editadas diretamente.
+
+## Postagem manual
+Arte postada à mão por Eri fica em `publicadas-manual/AAAAMMDD_HHMM_serie.png` (ou sem arquivo, quando não houver) e a linha da planilha vai para PUBLICADA com a observação "postagem manual". O n8n não lê essa pasta.

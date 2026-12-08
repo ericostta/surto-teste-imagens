@@ -35,7 +35,7 @@ def ls(p):
 
 def main():
     corrigir = "--corrigir" in sys.argv
-    pub = {p: set(ls(p)) for p in ["publicadas", "publicadas-eri", "publicadas-threads"]}
+    pub = {p: set(ls(p)) for p in ["publicadas", "publicadas-eri", "publicadas-threads", "publicadas-manual"]}
     fila = {p: set(ls(p)) for p in ["fila", "fila-eri", "fila-threads"]}
     problemas, mudancas = [], []
     excecoes = set()
