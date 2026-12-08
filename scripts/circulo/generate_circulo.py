@@ -297,7 +297,11 @@ def main():
     d.text((W / 2, CY + D / 2 + 80), "@surtodelucidez", font=fonte(REG, 34), fill=cor_ass, anchor="mm")
     d.text((W / 2, CY + D / 2 + 116), a.edicao, font=fonte(REG, 24), fill=cor_ass, anchor="mm")
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
-    img.save(a.out)
+    # branco puro (255,255,255) com perfil sRGB embutido: evita que o app
+    # reinterprete as cores e mostre o fundo acinzentado
+    from PIL import ImageCms
+    srgb = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
+    img.save(a.out, icc_profile=srgb, optimize=True)
     print(f"APROVADO: salvo em {a.out}")
 
 if __name__ == "__main__":
