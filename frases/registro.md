@@ -119,3 +119,6 @@ Cada linha: número | data | plataforma | frase | território | temperatura | pe
 
 ## Observação
 Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a memória do usuário (/areas/skill-frases-diarias.md) para numeração e controle de repetição.
+
+| 142 | 09/12/2026 | X (manual, 12h) | Trabalhar muito costuma ser a forma mais respeitável de não olhar para o resto da vida. | trabalho/fuga | incisiva | impessoal | "Trabalhar muito costuma ser a forma mais respeitável de X" | excesso de trabalho como fuga socialmente aceita |
+| 143 | 09/12/2026 | Threads (auto, 13h00) | Quem aprende a ouvir de verdade descobre que quase ninguém precisa de conselho, só de testemunha. | escuta/relações | observacional | impessoal | "Quem aprende a X descobre que quase ninguém precisa de Y, só de Z" | ouvir como testemunhar, não aconselhar |
