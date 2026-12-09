@@ -314,6 +314,7 @@ Próxima: 087
 
 ## NINGUÉM LEGENDA, nota de 07/12/2026
 - NL-035 (enfileirada para 08/12/2026, 18h00, fila/20261208_1800_ninguemlegenda.png, feita no chat em 07/12): NA FOTO "Uma luz acesa na varanda em pleno dia." FORA "O filho avisou que só chega à noite. Ela acendeu às oito da manhã." Crítico v2.2 aprovada (88). Próxima edição: 036
+- NL-036 (enfileirada para 09/12/2026, 18h00, fila/20261209_1800_ninguemlegenda.png, feita em 09/12 pela tarefa automática): NA FOTO "Uma porta de quarto fechada, com papel colado na madeira." FORA "O papel pede silêncio. Quem estuda lá dentro é o pai, aos cinquenta e oito anos, e a casa inteira respeita." Mecanismo M07, emoção ironia. Filtros determinísticos aprovados. Foto gpt-image-2 (6 créditos, 1 geração; cópia local da ferramenta com 882 px de largura, aviso de faixa de atenção). Crítico NÃO independente: previsões cegas e veredicto feitos pela mesma sessão, sem agentes isolados (BOA só como autoavaliação). Próxima edição: 037
 - 035 | 08/12/2026 | O banco do carona | oficina mecânica de bairro (Dione e Tavinho) | enfileirada no chat em 07/12 (trio z-image-turbo; 5 gerações; emblema do carro retocado na foto da direita)
 - Próxima edição: 036 (09/12/2026), película 035 | 036 | 037
 
