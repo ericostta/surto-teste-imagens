@@ -6,7 +6,7 @@ A memória do Claude não guarda mais contadores. As cópias de registro dentro 
 
 ## Uma planilha por série
 circulo, permissao, cartaz, citacao, bomdia, porqueimporta, cenacortada, ninguemlegenda, frases (X e Threads),
-cenaboteriana, confessa, acervodouso, quaseouvido. Séries futuras ganham a sua planilha no mesmo formato.
+cenaboteriana, confessa, acervodouso, cenacotidiana. Séries futuras ganham a sua planilha no mesmo formato.
 
 Colunas: `numero, data, estado, arquivo, texto, origem, observacao`
 - `data`: AAAAMMDD do dia de publicação previsto.

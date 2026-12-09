@@ -24,7 +24,7 @@ HOJE = datetime.date.today().strftime("%Y%m%d")
 SUFIXO = {  # série automática -> sufixo do arquivo na fila
     "circulo": "circulo", "permissao": "permissao", "cartaz": "cartaz", "citacao": "citacao",
     "bomdia": "bomdia", "cenacortada": "cenacortada", "ninguemlegenda": "ninguemlegenda",
-    "porqueimporta": "porqueimporta", "quaseouvido": "quaseouvido",
+    "porqueimporta": "porqueimporta", "cenacotidiana": "cenacotidiana",
 }
 
 
