@@ -1,0 +1,84 @@
+{
+ "perfil": "D",
+ "numero": "037",
+ "aprovacao_tecnica": true,
+ "falhas": [],
+ "falhas_numeracao": [],
+ "avisos": [
+  "contraste efetivo de 'numero' abaixo do limite provisório (média 2.78, pior decil 2.72); limiar não homologado, avaliar a legibilidade",
+  "contraste efetivo de 'rotulo NA FOTO' abaixo do limite provisório (média 3.73, pior decil 3.53); limiar não homologado, avaliar a legibilidade",
+  "contraste efetivo de 'NA FOTO texto' abaixo do limite provisório (média 3.9, pior decil 3.69); limiar não homologado, avaliar a legibilidade",
+  "contraste efetivo de 'rotulo FORA' abaixo do limite provisório (média 3.93, pior decil 3.73); limiar não homologado, avaliar a legibilidade",
+  "contraste efetivo de 'assinatura' abaixo do limite provisório (média 2.96, pior decil 2.85); limiar não homologado, avaliar a legibilidade"
+ ],
+ "texto_alterado": false,
+ "numero_exibido": "037",
+ "contraste": {
+  "titulo": {
+   "media": 4.59,
+   "pior_decil": 2.92,
+   "abaixo_do_limite": false
+  },
+  "numero": {
+   "media": 2.78,
+   "pior_decil": 2.72,
+   "abaixo_do_limite": true
+  },
+  "rotulo NA FOTO": {
+   "media": 3.73,
+   "pior_decil": 3.53,
+   "abaixo_do_limite": true
+  },
+  "NA FOTO texto": {
+   "media": 3.9,
+   "pior_decil": 3.69,
+   "abaixo_do_limite": true
+  },
+  "rotulo FORA": {
+   "media": 3.93,
+   "pior_decil": 3.73,
+   "abaixo_do_limite": true
+  },
+  "FORA texto": {
+   "media": 4.63,
+   "pior_decil": 4.43,
+   "abaixo_do_limite": false
+  },
+  "assinatura": {
+   "media": 2.96,
+   "pior_decil": 2.85,
+   "abaixo_do_limite": true
+  }
+ },
+ "caixas": {
+  "titulo": [
+   84.0,
+   292.0,
+   626.4,
+   442.0
+  ],
+  "numero": [
+   109.6,
+   1556.0,
+   135.9,
+   1569.0
+  ],
+  "assinatura": [
+   84.0,
+   1526.0,
+   318.3,
+   1552.0
+  ]
+ },
+ "medidas": {
+  "linhas_na_foto": 2,
+  "linhas_fora": 3,
+  "px_na_foto": 44,
+  "px_fora": 50,
+  "y_inicio_blocos": 1023,
+  "y_assinatura": 1526
+ },
+ "simulacao": false,
+ "aprovacao_visual": "pendente de Eri (a skill nunca aprova arte)",
+ "png_sha256": "f58f1ee4ff67ee8b8f1d31ddd2a5b53924a523b16f444739cd07e6fdd8929b0b"
+}
