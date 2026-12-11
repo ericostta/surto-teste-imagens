@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A ÚLTIMA FALA (antes CENA COTIDIANA) v2 (quadro de cinema). Story 1080x1920.
+"""A Última Fala (antes CENA COTIDIANA) v2 (quadro de cinema). Story 1080x1920.
 
 Uso:
   python3 compor_cena.py episodio.json foto.png saida.png --edicao 001
@@ -123,7 +123,7 @@ def main():
         y = legenda(d, y + 12, l, f, cor) + 26
 
     # faixa de baixo: nome da série e número, fora do quadro (não disputam com as falas)
-    d.text((W / 2, FRAME_BOT + 62), f"A ÚLTIMA FALA  ·  {a.edicao}", font=F("Inter-Medium.otf", 26), fill=GREY, anchor="ma")
+    d.text((W / 2, FRAME_BOT + 62), f"A Última Fala  ·  {a.edicao}", font=F("Inter-Medium.otf", 26), fill=GREY, anchor="ma")
 
     srgb = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
     img.save(a.saida, icc_profile=srgb, optimize=True)
