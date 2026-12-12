@@ -127,3 +127,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 | 146 | 11/12/2026 | X (manual, 12h) | Envelhecer é descobrir que a maioria das pessoas que a gente queria impressionar nunca estava olhando. | envelhecimento/expectativa | observacional | a gente | "Envelhecer é descobrir que a maioria das pessoas que X nunca estava Y" | plateia imaginária some com o tempo |
 | 147 | 11/12/2026 | Threads (auto, 13h00) | A saudade mais difícil é a de um lugar que continua existindo, só que sem a gente dentro. | lugares/pertencimento | contemplativa | a gente | "A saudade mais difícil é a de X que continua existindo, só que sem Y" | saudade de lugar que segue existindo |
+
+| 148 | 12/12/2026 | X (manual, 12h) | Pedir desculpas depressa demais, muitas vezes, é só um jeito de fechar o assunto antes que ele doa. | desculpa/relações | incisiva | impessoal | "Pedir X depressa demais, muitas vezes, é só um jeito de Y" | desculpa rápida encerra o assunto sem encarar a dor |
+| 149 | 12/12/2026 | Threads (auto, 13h00) | A gente chama de acaso muita coisa que não teve coragem de chamar de escolha. | escolha/autoengano | observacional | a gente | "A gente chama de X muita coisa que não teve coragem de chamar de Y" | acaso como disfarce de escolha não assumida |
