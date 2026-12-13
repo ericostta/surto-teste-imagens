@@ -131,5 +131,5 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 | 148 | 12/12/2026 | X (manual, 12h) | Pedir desculpas depressa demais, muitas vezes, é só um jeito de fechar o assunto antes que ele doa. | desculpa/relações | incisiva | impessoal | "Pedir X depressa demais, muitas vezes, é só um jeito de Y" | desculpa rápida encerra o assunto sem encarar a dor |
 | 149 | 12/12/2026 | Threads (auto, 13h00) | A gente chama de acaso muita coisa que não teve coragem de chamar de escolha. | escolha/autoengano | observacional | a gente | "A gente chama de X muita coisa que não teve coragem de chamar de Y" | acaso como disfarce de escolha não assumida |
 
-| 150 | 13/12/2026 | X (manual, 12h) | Gentileza que só aparece quando há plateia é apenas figurino. | caráter/aparência | incisiva | impessoal | "X que só aparece quando há Y é apenas Z" |
+| 150 | 13/12/2026 | X (manual, 12h) | Há virtudes que só vivem sob olhares. Apagadas as luzes, morre com elas o virtuoso. | caráter/aparência | filosófica | impessoal | "Há X que só vivem sob Y. Sem Y, morre com elas o Z" | virtude que depende de olhares 
 | 151 | 13/12/2026 | Threads (auto, 13h00) | Há quem leve uma vida inteira para entender que ser querido e ser necessário não são a mesma coisa. | relações/pertencimento | observacional | impessoal | "Há quem leve X para entender que Y" |
