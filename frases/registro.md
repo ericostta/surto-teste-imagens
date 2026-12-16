@@ -133,3 +133,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 | 150 | 13/12/2026 | X (manual, 12h) | Há virtudes que só vivem sob olhares. Apagadas as luzes, morre com elas o virtuoso. | caráter/aparência | filosófica | impessoal | "Há X que só vivem sob Y. Sem Y, morre com elas o Z" | virtude que depende de olhares 
 | 151 | 13/12/2026 | Threads (auto, 13h00) | Há quem leve uma vida inteira para entender que ser querido e ser necessário não são a mesma coisa. | relações/pertencimento | observacional | impessoal | "Há quem leve X para entender que Y" |
+
+| 153 | 16/12/2026 | X (manual, 12h) | Algumas decisões não precisam de mais informação, só de menos desculpa. | decisão/autoengano | observacional | impessoal | "Algumas X não precisam de mais Y, só de menos Z" | decidir é falta de desculpa, não de informação |
+| 154 | 16/12/2026 | Threads (auto, 13h00) | Quase ninguém perde a paciência de uma vez; ela vai sendo gasta em pequenas concessões que ninguém notou. | paciência/convivência | observacional | impessoal | "Quase ninguém perde X de uma vez; ela vai sendo gasta em Y" | paciência gasta em concessões pequenas |
