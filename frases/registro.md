@@ -136,3 +136,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 | 153 | 16/12/2026 | X (manual, 12h) | Algumas decisões não precisam de mais informação, só de menos desculpa. | decisão/autoengano | observacional | impessoal | "Algumas X não precisam de mais Y, só de menos Z" | decidir é falta de desculpa, não de informação |
 | 154 | 16/12/2026 | Threads (auto, 13h00) | Quase ninguém perde a paciência de uma vez; ela vai sendo gasta em pequenas concessões que ninguém notou. | paciência/convivência | observacional | impessoal | "Quase ninguém perde X de uma vez; ela vai sendo gasta em Y" | paciência gasta em concessões pequenas |
+
+- 155 (17/12/2026, X manual 12h): "Muita gente não tem medo de mudar; tem medo de descobrir que podia ter mudado antes." insight: medo da mudança é medo do atraso
+- 156 (17/12/2026, Threads 13h): "Há cansaços que noite nenhuma resolve, porque nasceram de coisas que a gente nunca disse em voz alta." insight: cansaço nascido de silêncio
