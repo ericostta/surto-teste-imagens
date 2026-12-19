@@ -141,3 +141,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 - 156 (17/12/2026, Threads 13h): "Há cansaços que noite nenhuma resolve, porque nasceram de coisas que a gente nunca disse em voz alta." insight: cansaço nascido de silêncio
 | 157 | 18/12/2026 | X (manual, 12h) | Nem toda paz é ausência de problema; às vezes é só ter parado de discutir consigo mesmo. | autoconflito/paz | contemplativa | impessoal | "Nem toda X é Y; às vezes é só Z" | paz como fim da briga interna |
 | 158 | 18/12/2026 | Threads (auto, 13h00) | Presente caro raramente compensa o que faltou durante o ano, mas quase todo mundo tenta. | relações/fim de ano | observacional | impessoal | "X raramente compensa Y, mas quase todo mundo tenta" | presente como compensação |
+
+| 159 | 19/12/2026 | X (manual, 12h) | Quase todo mundo sabe o que quer; o difícil é aceitar o que isso custa. | decisão/custo | incisiva |
+| 160 | 19/12/2026 | Threads (auto, 13h00) | Amizade de verdade é a que sobrevive ao primeiro silêncio sem pedir explicação. | relações/amizade | afetiva |
