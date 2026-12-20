@@ -144,3 +144,5 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 | 159 | 19/12/2026 | X (manual, 12h) | Quase todo mundo sabe o que quer; o difícil é aceitar o que isso custa. | decisão/custo | incisiva |
 | 160 | 19/12/2026 | Threads (auto, 13h00) | Amizade de verdade é a que sobrevive ao primeiro silêncio sem pedir explicação. | relações/amizade | afetiva |
+| 160 | 20/12/2026 | X (manual, 12h) | Há perdões que só acontecem quando a gente para de esperar que o outro entenda o que fez. | relações/perdão | contemplativa | a gente | "Há X que só acontecem quando Y" | perdão sem reconhecimento |
+| 161 | 20/12/2026 | Threads (13h) | Quase toda pressa é só medo de ficar sozinho com o que a gente anda adiando sentir. | autoengano/pressa | incisiva | a gente | "Quase toda X é só medo de Y" | pressa como fuga do sentir |
