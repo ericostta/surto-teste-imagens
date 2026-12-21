@@ -1,0 +1,5 @@
+Registro diário de créditos da Kairogen (pedido de Eri em 21/12/2026), para balanço semanal e planejamento de custos.
+Uma linha "TOTAL" por dia (saldo no fim do dia e gasto do dia) e uma linha por série que gerou imagem ou áudio no dia.
+Colunas: data (AAAAMMDD), saldo_fim_do_dia, gasto_do_dia, serie, pecas (peças publicadas ou enfileiradas), geracoes (chamadas pagas), refeitas (gerações que não foram usadas), creditos (da série no dia), observacao.
+Renovação do plano (saldo sobe): registrar na observação e não contar como gasto negativo.
+Balanço semanal aos domingos: total da semana, por série, taxa de refação (refeitas / geracoes) e projeção para o ciclo.
