@@ -1,0 +1,24 @@
+Fila do teste internacional no Threads do @surtodelucidez (início 22/12/2026, decisão de Eri em 21/12/2026).
+
+Um post por dia, às 19h30 (America/Sao_Paulo), publicado pelo n8n "Threads Internacional surtodelucidez".
+Séries do teste: frase do dia, O Peso Real, O que Ninguém Legenda. Fora: Você Faria o Quê? (enquete).
+Círculo Tipográfico entra só numa segunda leva.
+
+Rodízio de 6 dias a partir de 22/12/2026 (dia 0):
+  0 frase do dia, inglês      3 frase do dia, espanhol
+  1 O Peso Real, espanhol     4 O Peso Real, inglês
+  2 O que Ninguém Legenda, inglês   5 O que Ninguém Legenda, espanhol
+índice = (dias desde 22/12/2026) mod 6
+
+Arquivo: fila-threads-intl/AAAAMMDD_1930.json
+{
+  "data": "AAAAMMDD",
+  "hora": "19:30",
+  "serie": "frase | o-peso-real | o-que-ninguem-legenda",
+  "idioma": "en | es",
+  "fonte": "de onde veio (número da frase, arquivo da fila etc.)",
+  "texto": "post adaptado, até 500 caracteres, sem hashtag, sem link",
+  "imagem": "URL raw.githubusercontent.com pública ou vazio (post só de texto)",
+  "alt": "texto alternativo no idioma do post, ou vazio"
+}
+Publicado: o n8n grava publicadas-threads-intl/AAAAMMDD_1930.txt com o link do post.
