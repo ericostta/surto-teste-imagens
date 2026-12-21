@@ -1,0 +1,83 @@
+{
+ "perfil": "D",
+ "numero": "046",
+ "aprovacao_tecnica": true,
+ "falhas": [],
+ "falhas_numeracao": [],
+ "avisos": [
+  "contraste efetivo de 'numero' abaixo do limite provisório (média 2.52, pior decil 2.45); limiar não homologado, avaliar a legibilidade",
+  "contraste efetivo de 'rotulo FORA' abaixo do limite provisório (média 3.41, pior decil 3.26); limiar não homologado, avaliar a legibilidade",
+  "contraste efetivo de 'FORA texto' abaixo do limite provisório (média 3.86, pior decil 3.73); limiar não homologado, avaliar a legibilidade",
+  "contraste efetivo de 'assinatura' abaixo do limite provisório (média 2.65, pior decil 2.57); limiar não homologado, avaliar a legibilidade"
+ ],
+ "texto_alterado": false,
+ "numero_exibido": "046",
+ "contraste": {
+  "titulo": {
+   "media": 4.55,
+   "pior_decil": 3.88,
+   "abaixo_do_limite": false
+  },
+  "numero": {
+   "media": 2.52,
+   "pior_decil": 2.45,
+   "abaixo_do_limite": true
+  },
+  "rotulo NA FOTO": {
+   "media": 5.09,
+   "pior_decil": 4.51,
+   "abaixo_do_limite": false
+  },
+  "NA FOTO texto": {
+   "media": 4.57,
+   "pior_decil": 3.43,
+   "abaixo_do_limite": false
+  },
+  "rotulo FORA": {
+   "media": 3.41,
+   "pior_decil": 3.26,
+   "abaixo_do_limite": true
+  },
+  "FORA texto": {
+   "media": 3.86,
+   "pior_decil": 3.73,
+   "abaixo_do_limite": true
+  },
+  "assinatura": {
+   "media": 2.65,
+   "pior_decil": 2.57,
+   "abaixo_do_limite": true
+  }
+ },
+ "caixas": {
+  "titulo": [
+   84.0,
+   292.0,
+   626.4,
+   442.0
+  ],
+  "numero": [
+   109.6,
+   1556.0,
+   136.8,
+   1569.0
+  ],
+  "assinatura": [
+   84.0,
+   1526.0,
+   318.3,
+   1552.0
+  ]
+ },
+ "medidas": {
+  "linhas_na_foto": 2,
+  "linhas_fora": 4,
+  "px_na_foto": 44,
+  "px_fora": 50,
+  "y_inicio_blocos": 960,
+  "y_assinatura": 1526
+ },
+ "simulacao": false,
+ "aprovacao_visual": "pendente de Eri (a skill nunca aprova arte)",
+ "png_sha256": "1fe230e3e15933d9bdfda0f779ba252cd40de2fbc3510fd8825b84e246e925bf"
+}
