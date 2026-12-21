@@ -1,0 +1,11 @@
+Comentários em português para o Threads do @eri_costta (decisão de Eri em 21/12/2026).
+Todo Story do @surtodelucidez que marca o @eri_costta é publicado no Threads do @eri_costta pelo fluxo
+"Marcação surtodelucidez → eri_costta". O fluxo busca aqui o comentário da hora do Story:
+  fila-comentarios-eri/AAAAMMDD_HH.txt   (HH = hora do Story, ex.: 20261222_08.txt para o Círculo das 8h)
+Sem arquivo, o post sai só com a imagem, como antes.
+
+Conteúdo: texto puro, até 500 caracteres, sem hashtag, sem link, sem emoji, sem travessão no meio de frases:
+  1) uma linha curta de contexto sobre a série, para quem nunca viu;
+  2) uma pergunta final curta e pessoal, ligada à peça, fácil de responder (reflexão, nunca briga ou política).
+  Em cerca de 1 de cada 3, a linha de contexto vira um convite que diz o que a pessoa ganha ao seguir, sem pedir.
+Quem gera: tarefa agendada "Comentários Threads eri_costta" (22h17 para o dia seguinte e 7h17 para o que faltar).
