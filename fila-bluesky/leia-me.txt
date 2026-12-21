@@ -1,0 +1,5 @@
+Fila do Bluesky (O Peso Real, 16h00). Para cada dia D:
+- D_1600_pesoreal.jpg: cena 4:5 (JPEG até 950 KB, limite do Bluesky é 1 MB)
+- D_1600_pesoreal_story.jpg: Story 9:16 com céu e cartão do Bluesky (vai no aviso do Telegram)
+- D_1600_pesoreal.json: texto do post, alt text, texto para o Instagram, largura e altura da cena
+O n8n (fluxo "Bluesky Publicar O Peso Real") publica às 16h00 e grava o link em publicadas-bluesky/D_1600_pesoreal.txt.
