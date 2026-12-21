@@ -1,4 +1,4 @@
-Fila multilíngue do Threads do @surtodelucidez (início 22/12/2026; decisão de Eri em 21/12/2026).
+Fila multilíngue do Threads do @surtodelucidez e do @eri_costta (mesmo conteúdo nos dois perfis) (início 22/12/2026; decisão de Eri em 21/12/2026).
 
 Todos os dias, as 3 séries em 3 idiomas (português, inglês e espanhol):
   série                    português                       inglês   espanhol
@@ -16,6 +16,10 @@ Arquivo por post: fila-threads-intl/AAAAMMDD_HHMM_<serie>_<idioma>.json
   "imagem": "URL raw.githubusercontent.com pública ou vazio (post só de texto)",
   "alt": "texto alternativo no idioma do post, ou vazio"
 }
-Publicação: n8n "Threads Multilíngue surtodelucidez" roda nos horários acima, publica o item devido mais antigo
-ainda não publicado e grava publicadas-threads-intl/<mesmo nome>.txt com o link. Aviso no Telegram.
+Imagem: a arte do Story do Instagram da série, copiada para fila-threads-intl/img/AAAAMMDD_<serie>.(png|jpg) (O Peso Real: o Story de fila-bluesky; O que Ninguém Legenda: a arte de fila/AAAAMMDD_1800_ninguemlegenda.png). A frase do dia não tem Story: post só de texto.
+O texto do post é o comentário no idioma do post.
+
+Publicação: n8n "Threads Multilíngue surtodelucidez" (nos horários acima) e "Threads Multilíngue eri_costta" (2 minutos depois).
+Cada um publica o item devido mais antigo ainda não publicado naquele perfil e grava o link em
+publicadas-threads-intl/ (surtodelucidez) ou publicadas-threads-intl-eri/ (eri_costta). Aviso no Telegram.
 Quem gera os arquivos: tarefa agendada "Threads multilíngue surtodelucidez" às 10h17.
