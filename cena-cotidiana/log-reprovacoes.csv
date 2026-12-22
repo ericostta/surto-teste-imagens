@@ -1,1 +1,10 @@
 id,data,falas,virada,etapa_reprovacao,motivo,item_lexico,acao,observacoes
+L001,2026-12-22,"Cliente: Só as pontas. Não mudo o cabelo por causa de homem. | Cabeleireira: Imagina, nem precisa. | Cliente: Mas pinta de ruivo. Ele odeia ruivo.",V3,preditor_cego,previsível: uma das três previsões fechou com a mesma mudança de cabelo por causa dele (pinta de ruivo),,descartada,finalista; sem reescrita boa na rodada
+L002,2026-12-22,Vizinha: A senhora não sente falta de movimento em casa? | Senhora: Que nada. Adoro o silêncio. A televisão fica ligada o dia todo.,V3,rubrica,"virada chega dentro da mesma fala e soa explicada; força da virada 7,5",,descartada,
+L003,2026-12-22,Estagiária: Você nunca leva trabalho pra casa? | Colega: Nunca. Separo bem as coisas. | Colega: Por isso ainda tô aqui.,V3,rubrica,"clareza abaixo do mínimo, duas falas seguidas do mesmo papel",,descartada,
+L004,2026-12-22,Moça: Cê mora longe do trabalho? | Moço: Vinte minutos. | Moça: E tá no trem a essa hora por quê? | Moço: Dou a volta comprida. Em casa não tem ninguém.,V1,rubrica,última fala nomeia a solidão (explica); formato de 4 falas já no limite,,descartada,
+L005,2026-12-22,Manicure: Qual cor hoje? | Cliente: Uma que peça aumento por mim.,V2,rubrica,"MORNA; fala escrita demais, naturalidade 7,5",,descartada,
+L006,2026-12-22,"Freguesa: Tá caro esse tomate. | Feirante: Tá caro porque tá bonito. | Freguesa: Então me dá o feio, que vai pro molho e ninguém vê.",V6,filtros,mesma virada da publicação anterior,,descartada,
+L007,2026-12-22,"Motorista: Quer que eu pegue o caminho mais rápido? | Passageira: Não, pode ir pelo mais longo. | Passageira: O almoço é na casa da sogra.",V1,rubrica,piada de sogra previsível desde a segunda fala,,descartada,
+L008,2026-12-22,Homem: Dá pra disfarçar as entradas? | Cabeleireiro: Dá. Só não dá pra disfarçar a testa.,V5,rubrica,graça vem do corpo de quem fala (veto de deboche de corpo),,descartada,
+L009,2026-12-22,"Neto: Vô, e se o senhor ganhar? | Avô: Paro de trabalhar. | Neto: Mas o senhor já é aposentado.",V7,rubrica,"força da virada 8, abaixo do mínimo; leitura ambígua",,descartada,
