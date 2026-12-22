@@ -57,6 +57,8 @@ def main():
         with open(caminho, encoding="utf-8") as f:
             linhas = list(csv.DictReader(f))
         campos = list(linhas[0].keys()) if linhas else None
+        if campos is not None and "numero" not in campos:
+            continue
         nums = [l["numero"] for l in linhas]
         for n in sorted(set(x for x in nums if nums.count(x) > 1)):
             problemas.append(f"{serie}: número repetido {n}")
