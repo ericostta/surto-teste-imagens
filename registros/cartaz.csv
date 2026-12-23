@@ -61,4 +61,4 @@ numero,data,estado,arquivo,texto,origem,observacao
 095,20261218,PUBLICADA,publicadas/20261218_1500_cartaz.png,todo mundo pede paz na ceia x e esquece de ligar o ano inteiro,frases/registro-series.md,paleta 3 preto/vermelho
 096,20261219,PUBLICADA,publicadas-manual/20261219_1500_cartaz.png,todo mundo acende a árvore x e deixa no escuro quem mora sozinho,frases/registro-series.md,paleta 1 rosa/creme | postagem manual (n8n parado de 18/12 18h a 20/12); confirmada por Eri em 20/12/2026 | a peça de 20/12 (balanço de fim de ano) não saiu e foi para arquivo/fila-vencida/
 097,20261221,PUBLICADA,publicadas/20261221_1500_cartaz.png,todo mundo lembra do amigo secreto x e esquece de ligar pra avó,frases/registro-series.md,paleta 0 amarelo/azul
-098,20261222,RESERVADA,fila/20261222_1500_cartaz.png,não adianta pedir paz para a ceia x e servir culpa de sobremesa,frases/registro-series.md,paleta 2 verde/laranja
+098,20261222,PUBLICADA,publicadas/20261222_1500_cartaz.png,não adianta pedir paz para a ceia x e servir culpa de sobremesa,frases/registro-series.md,paleta 2 verde/laranja
