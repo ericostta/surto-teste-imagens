@@ -14,3 +14,11 @@ L012,2026-12-23,"Feirante: Leva a dúzia, freguesa, sai mais barato. | Freguesa:
 L013,2026-12-23,Chefe: Consegue entregar até sexta? | Moço: Consigo. Qual sexta?,V2,filtros,7 palavras (mínimo 8),,descartada,
 L014,2026-12-23,"Passageiro: Motorista, ainda demora muito? | Motorista: Só mais um pouquinho. Tô falando isso desde a Sé.",V4,rubrica,"MORNA; força da virada 7,5",,descartada,
 L015,2026-12-23,"Cliente: Esse corte me deixa mais nova? | Cabeleireira: Deixa. Mas pouco, pra ninguém desconfiar.",V5,rubrica,"MORNA; força da virada 8, abaixo do mínimo",,descartada,
+L016,2026-12-24,"Ônibus lotado, 18h. Senhora: Eu sempre pego o ônibus mais cheio. | Moço: Por quê? | Senhora: No vazio eu tenho que segurar.",V6,preditor_cego,previsível: uma das três previsões fechou com o mesmo motivo (no cheio ela não cai),,descartada,finalista; sem reescrita boa na rodada
+L017,2026-12-24,Moça: Terminei com ele ontem. | Amiga: E ele aceitou bem? | Moça: Aceitou. Quem não aceitou foi a mãe dele.,V1,rubrica,"MORNA; força da virada 7,5",,descartada,
+L018,2026-12-24,Moço: Meu chefe disse que eu sou insubstituível. | Colega: Que ótimo! | Moço: Por isso não me deixa tirar férias.,V5,rubrica,"previsível desde a primeira fala; força da virada 7,5",,descartada,
+L019,2026-12-24,"Senhora: Minha neta me ensinou a mandar áudio. | Moça: Que bom, agora a senhora fala com ela todo dia. | Senhora: Falo. Ela já tá arrependida.",V1,rubrica,"força da virada 8, abaixo do mínimo",,descartada,
+L020,2026-12-24,"Cobrador: Tem trocado aí? | Moço: Tenho. Até o dia cinco, tenho.",V2,filtros,mesma virada da publicação anterior,,descartada,
+L021,2026-12-24,"Vizinha: O senhor não vai na reunião do condomínio? | Vizinho: Não. Se eu for, me elegem síndico.",V6,rubrica,"MORNA; piada de condomínio conhecida, força da virada 7",,descartada,
+L022,2026-12-24,Moço: Minha mãe liga toda hora pra saber se eu cheguei bem. | Amiga: Que amor. | Moço: Ela quer saber se eu passei no mercado.,V1,rubrica,"MORNA; força da virada 7,5",,descartada,
+L023,2026-12-24,Moça: Três anos nesse emprego e nunca tirei férias. | Amiga: Pelo menos você é valorizada lá. | Moça: Sou. Por isso não deixam eu sair.,V5,controle_repeticao,mesmo núcleo da reserva R008 e de L018 (assiduidade/valorização que prende); força da virada 8,,descartada,
