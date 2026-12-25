@@ -149,3 +149,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 - Frase 164 (22/12, X 12h, manual): "Muita gente chama de maturidade o que é só cansaço de insistir em ser entendido."
 - Frase 165 (22/12, Threads 13h): "Saudade de verdade não pede que a pessoa volte; pede só que a gente não finja que ela nunca existiu." Sem Story gerado (suspenso).
+
+- Frase 170 (25/12, X 12h, manual): "Generosidade de verdade costuma ser silenciosa; quem dá esperando aplauso está só fazendo um investimento com boa aparência." insight: generosidade sem plateia
+- Frase 171 (25/12, Threads 13h): "Pouca coisa envelhece tão bem quanto uma conversa franca que a gente teve justamente na hora em que deu medo." insight: franqueza corajosa. Sem Story gerado (suspenso).

@@ -65,4 +65,5 @@ numero,data,estado,arquivo,texto,origem,observacao
 097,20261221,PUBLICADA,publicadas/20261221_1100_permissao.png,fica autorizado a chorar sem estragar a festa de ninguém,frases/registro-series.md,cluster: tristeza em tempo de festa
 098,20261222,PUBLICADA,publicadas/20261222_1100_permissao.png,fica autorizado a pedir ajuda sem explicar o motivo,frases/registro-series.md,cluster: pedir ajuda sem justificar
 099,20261223,PUBLICADA,publicadas/20261223_1100_permissao.png,fica autorizado a sair da mesa quando o assunto machucar,frases/registro-series.md,cluster: limites com a família em data festiva
-100,20261224,RESERVADA,fila/20261224_1100_permissao.png,fica autorizado a deixar a cadeira vazia doer,frases/registro-series.md,cluster: ausência na ceia de Natal
+100,20261224,PUBLICADA,publicadas/20261224_1100_permissao.png,fica autorizado a deixar a cadeira vazia doer,frases/registro-series.md,cluster: ausência na ceia de Natal
+101,20261225,RESERVADA,fila/20261225_1100_permissao.png,fica autorizado a não sentir o espírito natalino,frases/registro-series.md,cluster: indiferença diante da data festiva
