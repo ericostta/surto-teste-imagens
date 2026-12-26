@@ -66,4 +66,5 @@ numero,data,estado,arquivo,texto,origem,observacao
 098,20261222,PUBLICADA,publicadas/20261222_1100_permissao.png,fica autorizado a pedir ajuda sem explicar o motivo,frases/registro-series.md,cluster: pedir ajuda sem justificar
 099,20261223,PUBLICADA,publicadas/20261223_1100_permissao.png,fica autorizado a sair da mesa quando o assunto machucar,frases/registro-series.md,cluster: limites com a família em data festiva
 100,20261224,PUBLICADA,publicadas/20261224_1100_permissao.png,fica autorizado a deixar a cadeira vazia doer,frases/registro-series.md,cluster: ausência na ceia de Natal
-101,20261225,RESERVADA,fila/20261225_1100_permissao.png,fica autorizado a não sentir o espírito natalino,frases/registro-series.md,cluster: indiferença diante da data festiva
+101,20261225,PUBLICADA,publicadas/20261225_1100_permissao.png,fica autorizado a não sentir o espírito natalino,frases/registro-series.md,cluster: indiferença diante da data festiva
+102,20261226,RESERVADA,fila/20261226_1100_permissao.png,fica autorizado a deixar o ano terminar sem balanço,frases/registro-series.md,cluster: balanço de fim de ano

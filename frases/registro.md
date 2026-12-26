@@ -152,3 +152,5 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 - Frase 170 (25/12, X 12h, manual): "Generosidade de verdade costuma ser silenciosa; quem dá esperando aplauso está só fazendo um investimento com boa aparência." insight: generosidade sem plateia
 - Frase 171 (25/12, Threads 13h): "Pouca coisa envelhece tão bem quanto uma conversa franca que a gente teve justamente na hora em que deu medo." insight: franqueza corajosa. Sem Story gerado (suspenso).
+| 172 | 26/12/2026 | X (manual, 12h) | Às vezes a tristeza não vem do que aconteceu, vem do que a gente tinha combinado em silêncio consigo mesmo que aconteceria. | emoções/autoengano | contemplativa | a gente | "Às vezes X não vem de Y, vem de Z" | tristeza nascida de expectativa silenciosa |
+| 173 | 26/12/2026 | Threads (13h) | O tempo não passa mais rápido com a idade; só deixa de caber nas desculpas que a gente usava para adiar. | tempo/autoengano | observacional | a gente | "X não Y mais rápido com Z; só W" | o tempo acelera quando as desculpas acabam |
