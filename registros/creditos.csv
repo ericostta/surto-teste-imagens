@@ -36,3 +36,7 @@ data,saldo_fim_do_dia,gasto_do_dia,serie,pecas,geracoes,refeitas,creditos,observ
 20261226,,,Cena Cortada,1,3,0,3,"051 loja de ferragens, trio z-image-turbo (3 fotos usadas)"
 20261226,,,O que Ninguém Legenda,1,1,0,6,"050 toalha com marca queimada, gpt-image-2 2k (preço subiu de 5 para 6 créditos)"
 20261226,,,Bom Dia.,1,1,0,4,"087 almofariz de pedra, nano-banana-2 1k"
+20261226,396,26,TOTAL,6,9,1,26,"422 menos 396 = 26, igual à soma do campo cost da galeria Kairogen (9 gerações mcp entre 05h51 e 21h39); a geração das 21h39 de 25/12 (Porque Importa 058) já estava contada; as linhas de Cena Cortada, O que Ninguém Legenda e Bom Dia. acima foram lançadas pelas próprias séries"
+20261226,396,,O Peso Real,1,1,0,7,"robô aspirador (fila Bluesky 16h00 e Threads), gpt-image-2 a 7 às 09h26"
+20261226,396,,Porque Importa,1,1,0,4,"059 Paulo Pontes (fila 27/12), gpt-image-2 a 4 às 21h39"
+20261226,396,,A Última Fala,1,2,1,2,"008 refeitório da firma, z-image-turbo a 1 (06h15 e 06h16)"
