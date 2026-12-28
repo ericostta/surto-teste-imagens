@@ -156,3 +156,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 | 173 | 26/12/2026 | Threads (13h) | O tempo não passa mais rápido com a idade; só deixa de caber nas desculpas que a gente usava para adiar. | tempo/autoengano | observacional | a gente | "X não Y mais rápido com Z; só W" | o tempo acelera quando as desculpas acabam |
 | 174 | 27/12/2026 | X (manual, 12h) | Respeito de verdade não pede que você concorde; pede que escute até o fim sem já ter a resposta pronta. | relações/respeito | incisiva | impessoal | "X de verdade não pede Y; pede Z" | respeito como escuta |
 | 175 | 27/12/2026 | Threads (13h) | Um bom limite não é muro; é só o aviso de onde a sua gentileza termina e a sua exaustão começa. | limites/autocuidado | contemplativa | impessoal | "Um bom X não é Y; é só Z" | limite como aviso |
+
+- 176 (X, 12h, 28/12/2026): "Certas pessoas cuidam sem fazer alarde: lembram do que você contou uma vez e perguntam de novo, como quem de fato ouviu."
+- 177 (Threads, 13h, 28/12/2026): "Cansar de se explicar costuma ser o começo de ficar só com quem já entendeu."

@@ -68,4 +68,5 @@ numero,data,estado,arquivo,texto,origem,observacao
 100,20261224,PUBLICADA,publicadas/20261224_1100_permissao.png,fica autorizado a deixar a cadeira vazia doer,frases/registro-series.md,cluster: ausência na ceia de Natal
 101,20261225,PUBLICADA,publicadas/20261225_1100_permissao.png,fica autorizado a não sentir o espírito natalino,frases/registro-series.md,cluster: indiferença diante da data festiva
 102,20261226,PUBLICADA,publicadas/20261226_1100_permissao.png,fica autorizado a deixar o ano terminar sem balanço,frases/registro-series.md,cluster: balanço de fim de ano
-103,20261227,RESERVADA,fila/20261227_1100_permissao.png,fica autorizado a não ter planos para janeiro,frases/registro-series.md,cluster: indefinição diante do ano novo
+103,20261227,PUBLICADA,publicadas/20261227_1100_permissao.png,fica autorizado a não ter planos para janeiro,frases/registro-series.md,cluster: indefinição diante do ano novo
+104,20261228,RESERVADA,fila/20261228_1100_permissao.png,fica autorizado a ter inveja de quem parece resolvido,frases/registro-series.md,cluster: inveja de quem parece ter a vida resolvida
