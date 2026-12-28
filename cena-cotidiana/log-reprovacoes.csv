@@ -46,3 +46,11 @@ L044,2026-12-27,"Senhor: Toda semana eu jogo os mesmos números. | Atendente: Nu
 L045,2026-12-27,"Moça: Nossa, quanta roupa. | Rapaz: Metade é dele. Ainda não tive coragem de devolver.",V2,rubrica,MORNA; a última fala explica o aperto,,descartada,
 L046,2026-12-27,"Vendedora: Com esse grau o senhor vai enxergar tudo. | Senhor: Tudo não, né? A conta de luz eu prefiro do jeito que tá.",V4,filtros,quarto humor seguido; última fala com mais de 12 palavras,,descartada,
 L047,2026-12-27,"Feirante: Experimenta a uva, freguesa! | Freguesa: Já experimentei na outra barraca. | Feirante: E não comprou? | Freguesa: Não. Tô almoçando assim.",V3,filtros,quarto humor seguido; V3 já usada 2 vezes nas últimas 7,,descartada,
+
+L048,2026-12-28,"Rapaz: Lavo tudo junto, branca com colorida. | Moça: E não mancha? | Rapaz: Mancha. Mas mancha tudo igual, aí ninguém percebe.",V6,preditor_cego,previsível: uma previsão fechou com tudo da mesma cor,,descartada,finalista
+L049,2026-12-28,"Senhora: E o apartamento novo, minha filha, é grande? | Moça: Enorme. A geladeira abre inteira.",V4,rubrica,"originalidade 7,5: piada de apartamento pequeno muito batida, risco de previsível",,descartada,
+L050,2026-12-28,"Colega: E as férias, descansou? | Moço: Muito. Almocei sentado três dias seguidos.",V4,rubrica,força da virada 8; mesmo tema e virada da vencedora,,descartada,
+L051,2026-12-28,Senhora: Deixo o relógio da cozinha dez minutos adiantado. | Moça: Pra não se atrasar? | Senhora: Não. Pra ter dez minutos que ninguém sabe.,V6,rubrica,teste do aforismo no limite; tom aperto em dia de humor; naturalidade 8,,descartada,
+L052,2026-12-28,Moça: O senhor tá esperando faz muito? | Senhor: Desde as nove. Nem peguei senha. Vim pelo ar-condicionado.,V1,rubrica,"economia 7,5; virada antecipada por ""nem peguei senha""",,descartada,
+L053,2026-12-28,Moço: Tá indo pra casa? | Moça: Tô indo pro outro serviço. Casa só amanhã cedo.,V1,rubrica,"MORNA; força da virada 7,5",,descartada,
+L054,2026-12-28,Moça: Que cachorro bonzinho. É do senhor? | Senhor: Era da minha mulher. Agora é ele que me leva pra passear.,V1,rubrica,tom aperto em dia de humor; última fala com mais de 12 palavras na prática; virada previsível,,descartada,
