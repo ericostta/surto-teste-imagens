@@ -54,3 +54,10 @@ L051,2026-12-28,Senhora: Deixo o relógio da cozinha dez minutos adiantado. | Mo
 L052,2026-12-28,Moça: O senhor tá esperando faz muito? | Senhor: Desde as nove. Nem peguei senha. Vim pelo ar-condicionado.,V1,rubrica,"economia 7,5; virada antecipada por ""nem peguei senha""",,descartada,
 L053,2026-12-28,Moço: Tá indo pra casa? | Moça: Tô indo pro outro serviço. Casa só amanhã cedo.,V1,rubrica,"MORNA; força da virada 7,5",,descartada,
 L054,2026-12-28,Moça: Que cachorro bonzinho. É do senhor? | Senhor: Era da minha mulher. Agora é ele que me leva pra passear.,V1,rubrica,tom aperto em dia de humor; última fala com mais de 12 palavras na prática; virada previsível,,descartada,
+L055,2026-12-29,Atendente: Estado civil? | Moça: Esperando ele responder.,V2,filtros,5 palavras (mínimo 8),,descartada,
+L056,2026-12-29,"Menina: Pai, por que você sempre pede o de queijo? | Pai: Porque é o que eu mais gosto. | Menina: Mas você nunca experimentou os outros.",V7,controle_repeticao,"camada 0: mesmo núcleo da 009 (criança revela falta de dinheiro da família); clareza 7,5",,descartada,
+L057,2026-12-29,"Senhora: Tô aqui desde as dez da manhã. | Moço: Calma, a senhora tá quase. Eu tô desde ontem.",V5,rubrica,"MORNA; força da virada 7,5",,descartada,
+L058,2026-12-29,"Filha: Mãe, a senhora ainda faz comida pra quatro? | Mãe: Faço. Se sobrar, eu tenho motivo pra ligar.",V1,rubrica,a última fala explica o aperto; força da virada 8,,descartada,
+L059,2026-12-29,"Neto: Vó, por que a senhora grita no telefone? | Avó: Ué, é pra Bahia.",V6,preditor_cego,previsível: uma previsão fechou com gritar porque é longe,,descartada,finalista
+L060,2026-12-29,Moça: Tô saindo com um cara que cozinha. | Amiga: Que sorte! | Moça: Sorte nada. Agora a louça é toda minha.,V1,rubrica,"MORNA; força da virada 7,5; originalidade 7,5",,descartada,
+L061,2026-12-29,Moça: A senhora põe o despertador pra que horas? | Senhora: Seis e meia. Mas acordo às seis. | Moça: Então pra que o despertador? | Senhora: Pra ter o gosto de desligar.,V6,rubrica,"economia 7,5 (4 falas para virada curta); força da virada 8",,descartada,
