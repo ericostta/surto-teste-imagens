@@ -67,4 +67,5 @@ numero,data,estado,arquivo,texto,origem,observacao
 101,20261225,PUBLICADA,publicadas/20261225_1500_cartaz.png,não adianta embrulhar o presente com capricho x e entregar a atenção pela metade,frases/registro-series.md,paleta 1 rosa/creme
 102,20261226,PUBLICADA,publicadas/20261226_1500_cartaz.png,todo mundo planeja o ano que vem x e não descansa do ano que passou,frases/registro-series.md,paleta 2 verde/laranja
 103,20261227,PUBLICADA,publicadas/20261227_1500_cartaz.png,todo mundo pede um ano novo x e carrega o velho medo junto,frases/registro-series.md,paleta 3 preto/vermelho
-104,20261228,RESERVADA,fila/20261228_1500_cartaz.png,não adianta prometer mudar na virada x e adiar o que dá para mudar hoje,frases/registro-series.md,paleta 0 amarelo/azul
+104,20261228,PUBLICADA,publicadas/20261228_1500_cartaz.png,não adianta prometer mudar na virada x e adiar o que dá para mudar hoje,frases/registro-series.md,paleta 0 amarelo/azul
+105,20261229,RESERVADA,fila/20261229_1500_cartaz.png,não adianta desejar feliz ano novo x e negar um bom dia o ano inteiro,frases/registro-series.md,paleta 1 rosa/creme

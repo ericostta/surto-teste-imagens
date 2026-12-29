@@ -159,3 +159,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 - 176 (X, 12h, 28/12/2026): "Certas pessoas cuidam sem fazer alarde: lembram do que você contou uma vez e perguntam de novo, como quem de fato ouviu."
 - 177 (Threads, 13h, 28/12/2026): "Cansar de se explicar costuma ser o começo de ficar só com quem já entendeu."
+
+- 178 (X, 12h, 29/12/2026): "Pouca coisa pesa tanto quanto um sim dado só para evitar o desconforto de um não."
+- 179 (Threads, 13h, 29/12/2026): "Quase todo mundo sabe quando uma coisa acabou; o que demora é parar de chamar de esperança o que já virou hábito."
