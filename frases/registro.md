@@ -162,3 +162,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 - 178 (X, 12h, 29/12/2026): "Pouca coisa pesa tanto quanto um sim dado só para evitar o desconforto de um não."
 - 179 (Threads, 13h, 29/12/2026): "Quase todo mundo sabe quando uma coisa acabou; o que demora é parar de chamar de esperança o que já virou hábito."
+
+- 180 (X, 12h, 30/12/2026): "Muita gente espera se sentir pronta para começar, sem notar que a coragem costuma chegar depois do primeiro passo, nunca antes." insight: coragem vem depois do primeiro passo
+- 181 (Threads, 13h, 30/12/2026): "Há dias em que o corpo cobra, de uma vez, tudo o que a cabeça jurou que aguentava." insight: o corpo cobra o que a cabeça prometeu
