@@ -61,3 +61,10 @@ L058,2026-12-29,"Filha: Mãe, a senhora ainda faz comida pra quatro? | Mãe: Fa�
 L059,2026-12-29,"Neto: Vó, por que a senhora grita no telefone? | Avó: Ué, é pra Bahia.",V6,preditor_cego,previsível: uma previsão fechou com gritar porque é longe,,descartada,finalista
 L060,2026-12-29,Moça: Tô saindo com um cara que cozinha. | Amiga: Que sorte! | Moça: Sorte nada. Agora a louça é toda minha.,V1,rubrica,"MORNA; força da virada 7,5; originalidade 7,5",,descartada,
 L061,2026-12-29,Moça: A senhora põe o despertador pra que horas? | Senhora: Seis e meia. Mas acordo às seis. | Moça: Então pra que o despertador? | Senhora: Pra ter o gosto de desligar.,V6,rubrica,"economia 7,5 (4 falas para virada curta); força da virada 8",,descartada,
+L062,2026-12-30,Síndica: Mais alguma reclamação de barulho? | Senhor: Eu. O menino do 302 parou com a bateria e agora eu não durmo.,V1,rubrica,"economia 7,5; última fala com mais de 12 palavras",,descartada,
+L063,2026-12-30,Moça: Minha samambaia morreu. | Vizinha: Acontece. Cê deve ter regado demais. | Moça: Ela era de plástico.,V3,filtros,"veto violencia (morreu); piada conhecida, risco de previsível",,descartada,
+L064,2026-12-30,"Menino: O senhor dorme aqui na portaria? | Porteiro: Não, só trabalho de noite. | Menino: Então quem cuida da sua casa?",V7,rubrica,força da virada 8; clareza 8; núcleo próximo da 009,,descartada,
+L065,2026-12-30,Vizinha: Só isso de roupa? Mora sozinho? | Rapaz: Faz duas semanas que moro.,V2,rubrica,naturalidade 8; clareza 8; núcleo próximo de R006,,descartada,
+L066,2026-12-30,Moça: Eu não fico cuidando da vida de ninguém. | Vizinha: Nem eu. | Moça: Viu que o do 52 voltou com a ex?,V3,rubrica,"originalidade 7,5: fofoca que se entrega muito batida",,descartada,
+L067,2026-12-30,"Moça: Ele ainda não respondeu. | Amiga: Calma, ele deve tá ocupado. | Moça: Ele tá online desde as seis.",V1,rubrica,MORNA; originalidade 7,,descartada,
+L068,2026-12-30,"Moça: Dormi no ônibus e passei do ponto. | Senhora: Relaxa, filha, todo mundo passa. | Moça: Era o ônibus da volta. Tô indo pro serviço de novo.",V5,rubrica,"economia 7,5; clareza 7,5",,descartada,
