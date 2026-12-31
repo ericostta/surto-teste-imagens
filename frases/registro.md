@@ -165,3 +165,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 
 - 180 (X, 12h, 30/12/2026): "Muita gente espera se sentir pronta para começar, sem notar que a coragem costuma chegar depois do primeiro passo, nunca antes." insight: coragem vem depois do primeiro passo
 - 181 (Threads, 13h, 30/12/2026): "Há dias em que o corpo cobra, de uma vez, tudo o que a cabeça jurou que aguentava." insight: o corpo cobra o que a cabeça prometeu
+
+- 182 (X, 12h, 31/12/2026): "Pouca coisa cansa tanto quanto sustentar uma versão de si que só existe para agradar quem já foi embora." insight: custo de manter uma versão de si para quem já saiu
+- 183 (Threads, 13h, 31/12/2026): "Nem toda coragem faz barulho; quase sempre é só levantar de novo e repetir a coisa difícil com um pouco mais de cuidado." insight: coragem silenciosa e repetida
