@@ -72,4 +72,5 @@ numero,data,estado,arquivo,texto,origem,observacao
 104,20261228,PUBLICADA,publicadas/20261228_1100_permissao.png,fica autorizado a ter inveja de quem parece resolvido,frases/registro-series.md,cluster: inveja de quem parece ter a vida resolvida
 105,20261229,PUBLICADA,publicadas/20261229_1100_permissao.png,fica autorizado a deixar mensagens sem resposta até janeiro,frases/registro-series.md,cluster: culpa por conversas pendentes no fim do ano
 106,20261230,PUBLICADA,publicadas/20261230_1100_permissao.png,fica autorizado a sentir medo do que ainda nem começou,frases/registro-series.md,cluster: medo do que ainda não começou (ano novo)
-107,20261231,RESERVADA,fila/20261231_1100_permissao.png,fica autorizado a brindar sem estar feliz,frases/registro-series.md,cluster: alegria obrigatória na virada
+107,20261231,PUBLICADA,publicadas/20261231_1100_permissao.png,fica autorizado a brindar sem estar feliz,frases/registro-series.md,cluster: alegria obrigatória na virada
+108,20270101,RESERVADA,fila/20270101_1100_permissao.png,fica autorizado a acordar cansado no primeiro dia do ano,frases/registro-series.md,cluster: cansaço que a virada do ano não cura
