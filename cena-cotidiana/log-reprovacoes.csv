@@ -82,3 +82,12 @@ L079,2027-01-01,"Vizinha: Vai viajar com essa mala toda? | Moço: Vou devolver. 
 L080,2027-01-01,Moça: O senhor tá esperando alguém? | Senhor: Tô esperando dar a hora de voltar pra casa.,V2,controle_repeticao,camada 0: núcleo próximo da 005 (solidão na velhice),,descartada,
 L081,2027-01-01,"Vizinha: Calor, né? | Senhora: Nem me fala. Hoje abri a geladeira só pra conversar com ela.",V4,rubrica,originalidade 7: piada da geladeira no calor muito batida,,descartada,
 L082,2027-01-01,Moço: Cê vai descer na próxima? | Moça: Vou descer onde a multidão deixar.,V2,rubrica,"MORNA; força da virada 7,5",,descartada,
+L083,2027-01-02,Freguês: Tá quanto o quilo do tomate? | Feirante: Pra levar ou pra reclamar?,V2,controle_repeticao,camada 3: tema dinheiro já 2 vezes nas últimas 7,,descartada,
+L084,2027-01-02,Mãe: Você arrumou o quarto? | Filho: Arrumei um lugar pra sentar.,V2,rubrica,MORNA; força da virada 7,,descartada,
+L085,2027-01-02,"Neto: Vó, a senhora tá melhor? | Avó: Tô. Mas não espalha, senão sua mãe para de vir.",V1,preditor_cego,previsível: uma previsão fechou com a dor da avó voltando todo domingo para a família vir,,descartada,finalista
+L086,2027-01-02,"Freguesa: Por que o senhor grita tanto? | Feirante: Se eu falar baixinho, o povo acha que é caro.",V6,filtros,mesma virada da publicação anterior; V6 já 2 vezes nas últimas 7,,descartada,
+L087,2027-01-02,"Menino: Quando eu crescer, vou construir prédio igual o senhor. | Pai: Não, filho. Você vai é morar num.",V7,preditor_cego,previsível: previsões fecharam com o pai que constrói e mora de aluguel e com o filho entrando pela porta da frente,,descartada,finalista
+L088,2027-01-02,"Moça: Tô há uma hora procurando vaga. | Vendedor: Calma, moça. Tem gente procurando desde ontem.",V5,filtros,mesmo tema da publicação anterior; V5 já 2 vezes nas últimas 7,,descartada,
+L089,2027-01-02,"Rapaz: Eu não ligo pra curtida, não. | Amigo: Então por que apagou a foto?",V3,rubrica,originalidade 7: última fala previsível depois da primeira,,descartada,
+L090,2027-01-02,Vizinha: Seu filho ainda mora com a senhora? | Senhora: As coisas dele ainda moram.,V2,rubrica,"naturalidade 7,5: fala escrita demais",,descartada,
+L091,2027-01-02,Vizinho: Ainda tá correndo todo dia? | Moço: Tô. Já chego no segundo poste.,V4,rubrica,MORNA; força da virada 8,,descartada,
