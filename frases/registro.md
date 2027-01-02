@@ -170,3 +170,6 @@ Cópias da skill threads-x não persistem entre sessões; usar este arquivo e a 
 - 183 (Threads, 13h, 31/12/2026): "Nem toda coragem faz barulho; quase sempre é só levantar de novo e repetir a coisa difícil com um pouco mais de cuidado." insight: coragem silenciosa e repetida
 - 184 (X, 12h, 01/01/2027): "Quase ninguém muda por convicção; a gente muda quando ficar igual passa a custar mais caro do que tentar." insight: mudança vem do custo de não mudar, não da convicção
 - 185 (Threads, 13h, 01/01/2027): "Tem trabalho que cansa menos pelo volume e mais por exigir que a gente pareça menos cansado do que está." insight: cansaço do trabalho vem de ter de disfarçar o cansaço
+
+- 186 (X, 12h, 02/01/2027): "O orgulho raramente grita; quase sempre ele só espera o outro pedir desculpa primeiro e chama isso de dignidade." insight: orgulho disfarçado de dignidade
+- 187 (Threads, 13h, 02/01/2027): "Boa parte da nossa rotina não foi escolhida; foi sendo repetida até parecer a única opção." insight: rotina por repetição e não por escolha

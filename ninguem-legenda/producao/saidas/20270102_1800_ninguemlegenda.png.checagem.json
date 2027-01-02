@@ -1,0 +1,78 @@
+{
+ "perfil": "D",
+ "numero": "056",
+ "aprovacao_tecnica": true,
+ "falhas": [],
+ "falhas_numeracao": [],
+ "avisos": [],
+ "texto_alterado": false,
+ "numero_exibido": "056",
+ "contraste": {
+  "titulo": {
+   "media": 13.41,
+   "pior_decil": 10.21,
+   "abaixo_do_limite": false
+  },
+  "numero": {
+   "media": 6.43,
+   "pior_decil": 6.39,
+   "abaixo_do_limite": false
+  },
+  "rotulo NA FOTO": {
+   "media": 10.68,
+   "pior_decil": 10.44,
+   "abaixo_do_limite": false
+  },
+  "NA FOTO texto": {
+   "media": 9.43,
+   "pior_decil": 5.29,
+   "abaixo_do_limite": false
+  },
+  "rotulo FORA": {
+   "media": 12.54,
+   "pior_decil": 10.23,
+   "abaixo_do_limite": false
+  },
+  "FORA texto": {
+   "media": 14.35,
+   "pior_decil": 12.34,
+   "abaixo_do_limite": false
+  },
+  "assinatura": {
+   "media": 6.8,
+   "pior_decil": 6.47,
+   "abaixo_do_limite": false
+  }
+ },
+ "caixas": {
+  "titulo": [
+   84.0,
+   292.0,
+   626.4,
+   442.0
+  ],
+  "numero": [
+   109.6,
+   1556.0,
+   136.4,
+   1569.0
+  ],
+  "assinatura": [
+   84.0,
+   1526.0,
+   318.3,
+   1552.0
+  ]
+ },
+ "medidas": {
+  "linhas_na_foto": 2,
+  "linhas_fora": 4,
+  "px_na_foto": 44,
+  "px_fora": 50,
+  "y_inicio_blocos": 960,
+  "y_assinatura": 1526
+ },
+ "simulacao": false,
+ "aprovacao_visual": "pendente de Eri (a skill nunca aprova arte)",
+ "png_sha256": "bf99d0eaa7030d96219cf1032a40fac1a8887b35ee3668ae0168c22a3a95bd2e"
+}
